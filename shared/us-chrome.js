@@ -86,7 +86,7 @@
       },
     ],
     trailing: [
-      { label: "Cargo & Curios", href: "/shop", style: "is-shop" },
+      { label: "Cargo & Curios", href: "/shop" },
     ],
     footer: [
       {
