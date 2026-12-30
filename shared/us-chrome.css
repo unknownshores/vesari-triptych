@@ -1,0 +1,569 @@
+/* ==========================================================================
+   UNKNOWN SHORES — EXACT PRODUCTION SITE CHROME
+   1. Official Top Menu Bar (from public-shell.css + shared-public-menu.mjs)
+   2. Exact Finished Left-Hand Compass Menu (.us-compass-atlas on wa_compass_atlas_bg.webp)
+   3. Exact Article Like & Follow World Bar (USW_ARTICLE_FOLLOW_COMPACT_V2)
+   4. Exact Verbatim Copyright, Art Disclaimer & SRD 5.2.1 Legal Block
+   5. Official Bottom Menu Bar (Get Lost in Unknown Shores)
+   ========================================================================== */
+
+@keyframes usCompassSpin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+:root {
+  --us-global-header-clearance: 60px;
+  --us-utility-left: clamp(8px, 0.95vw, 16px);
+  --us-compass-dock-size: clamp(72px, 5.3vw, 116px);
+}
+
+/* ==========================================================================
+   1. OFFICIAL TOP MENU BAR
+   ========================================================================== */
+.shared-site-bar {
+  position: sticky;
+  top: 0;
+  z-index: 120;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  width: 100%;
+  min-height: 56px;
+  padding: 0.35rem clamp(1rem, 3vw, 2.6rem);
+  color: #f3dfc5;
+  background: rgba(10, 19, 25, 0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(190, 147, 97, 0.34);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+  font-family: "Cinzel", "Marcellus", Georgia, serif;
+}
+
+.shared-site-brand {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #f3dfc5;
+}
+.shared-site-brand img {
+  display: block;
+  height: 36px;
+  width: auto;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.65));
+}
+
+.shared-site-primary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0 clamp(0.45rem, 1.3vw, 1.25rem);
+  margin: 0 auto;
+}
+.shared-site-primary .menu {
+  position: relative;
+}
+.shared-site-primary :is(a, summary),
+.shared-site-footer a {
+  color: inherit;
+  text-decoration: none;
+}
+.shared-site-primary > a,
+.shared-site-primary summary {
+  display: flex;
+  gap: 0.42rem;
+  align-items: center;
+  min-height: 42px;
+  padding: 0 0.25rem;
+  white-space: nowrap;
+  cursor: pointer;
+  list-style: none;
+  text-transform: uppercase;
+  font: 600 0.7rem/1.25 "Cinzel", "Marcellus", Georgia, serif;
+  letter-spacing: 0.095em;
+  transition: color 0.18s ease;
+}
+.shared-site-primary summary::-webkit-details-marker {
+  display: none;
+}
+.shared-site-primary summary::after {
+  content: "";
+  width: 0.34rem;
+  height: 0.34rem;
+  margin-top: -2px;
+  border: solid #d9a76f;
+  border-width: 0 1.25px 1.25px 0;
+  transform: rotate(45deg);
+  transition: transform 0.18s ease;
+}
+.shared-site-primary details[open] summary::after {
+  margin-top: 3px;
+  transform: rotate(225deg);
+}
+.shared-site-primary > a.is-shop {
+  color: #f6c892;
+}
+.shared-site-primary ul {
+  position: absolute;
+  inset: calc(100% + 4px) auto auto 0;
+  z-index: 150;
+  min-width: 13.5rem;
+  width: max-content;
+  max-width: min(19rem, calc(100vw - 1.5rem));
+  margin: 0;
+  padding: 0.4rem 0.65rem;
+  list-style: none;
+  border: 1px solid rgba(190, 147, 97, 0.46);
+  background: rgba(12, 23, 31, 0.98);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.65);
+}
+.shared-site-primary .menu:nth-last-child(2) ul {
+  inset-inline: auto 0;
+}
+.shared-site-primary ul a {
+  display: flex;
+  align-items: center;
+  min-height: 38px;
+  padding: 0.42rem 0.4rem;
+  font: 500 0.92rem/1.3 "EB Garamond", Georgia, serif;
+  color: #ffe7c6;
+  border-radius: 3px;
+  transition: background 0.16s ease, color 0.16s ease;
+}
+.shared-site-primary ul a:hover {
+  background: rgba(217, 167, 111, 0.14);
+  color: #ffda9a;
+}
+.shared-site-primary ul .menu-unavailable {
+  display: flex;
+  align-items: center;
+  min-height: 38px;
+  padding: 0.42rem 0.4rem;
+  font: 500 0.9rem/1.3 "EB Garamond", Georgia, serif;
+  color: #ffe7c6;
+  opacity: 0.55;
+  cursor: default;
+}
+.shared-site-primary :is(a, summary):hover,
+.shared-site-footer a:hover {
+  color: #ffda9a;
+}
+.shared-site-primary :is(a, summary):focus-visible,
+.shared-site-footer a:focus-visible {
+  outline: 2px solid #f3c98f;
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   2. EXACT FINISHED WORLD ANVIL LEFT-HAND COMPASS MENU (.us-compass-atlas)
+   Matches live #world-navigation-sidebar + 6982203 spinning compass trigger
+   ========================================================================== */
+.world-navigation-palette-trigger {
+  position: fixed;
+  top: calc(var(--us-global-header-clearance) + 8px);
+  left: var(--us-utility-left);
+  z-index: 210;
+  width: var(--us-compass-dock-size);
+  height: var(--us-compass-dock-size);
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.world-navigation-palette-trigger img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transform-origin: center center;
+  animation: usCompassSpin 20s linear infinite;
+  transition: filter 0.3s ease;
+}
+.world-navigation-palette-trigger:hover img,
+.world-navigation-palette-trigger:focus-visible img,
+.world-navigation-palette-trigger[aria-expanded="true"] img {
+  animation: usCompassSpin 12s linear infinite;
+  filter:
+    drop-shadow(0 0 10px rgba(139, 69, 19, 0.48))
+    drop-shadow(0 0 13px rgba(205, 127, 50, 0.48))
+    drop-shadow(0 0 62px rgba(233, 170, 92, 0.60));
+}
+.world-navigation-palette-trigger:focus-visible {
+  outline: 2px solid #f3c98f;
+  outline-offset: 4px;
+  border-radius: 50%;
+}
+
+.us-compass-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 204;
+  background: transparent;
+  display: none;
+}
+.us-compass-backdrop.is-open {
+  display: block;
+}
+
+#world-navigation-sidebar {
+  position: fixed;
+  top: calc(var(--us-global-header-clearance) + var(--us-compass-dock-size) + 14px);
+  left: var(--us-utility-left);
+  z-index: 208;
+  width: min(470px, calc(100vw - 32px));
+  max-height: calc(100vh - var(--us-global-header-clearance) - var(--us-compass-dock-size) - 28px);
+  overflow-y: auto;
+  display: none;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(143, 79, 45, 0.75) transparent;
+}
+#world-navigation-sidebar.is-open {
+  display: block;
+  animation: usCompassAtlasOpen 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+@keyframes usCompassAtlasOpen {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.us-compass-atlas {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 20px 26px 20px;
+  background: transparent url("../assets/canon/wa_compass_atlas_bg.webp") center center / 100% 100% no-repeat;
+  border: 0;
+  box-shadow: none;
+  filter: drop-shadow(0 16px 28px rgba(0, 0, 0, 0.65));
+  color: #302219;
+  text-align: left;
+}
+
+.us-compass-links {
+  display: grid;
+  grid-template-columns: minmax(0, 1.17fr) minmax(0, 1fr);
+  gap: 8px 18px;
+  align-items: start;
+}
+.us-compass-group:first-child {
+  grid-row: span 2;
+}
+.us-compass-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 24px;
+  margin: 0 0 6px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgba(99, 51, 37, 0.34);
+  font-family: "IM Fell English SC", "Cinzel Decorative", Georgia, serif;
+  font-size: 14.5px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #4d231b;
+}
+.us-compass-label::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  background: #4d231b;
+  transform: rotate(45deg);
+  flex: none;
+}
+
+.us-compass-group a {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 25px;
+  padding: 3px 4px;
+  color: #302219;
+  background: none;
+  border: 0;
+  box-shadow: none;
+  font-family: "Lora", "EB Garamond", Georgia, serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.25;
+  text-decoration: none;
+  transition: color 0.16s ease, transform 0.16s ease;
+}
+.us-compass-group a:hover,
+.us-compass-group a:focus-visible {
+  color: #6b2416;
+  background: none;
+  box-shadow: none;
+  text-decoration: none;
+  transform: translateX(2px);
+}
+.us-compass-ico {
+  width: 15px;
+  text-align: center;
+  color: #633325;
+  font-size: 12px;
+  flex: none;
+  opacity: 0.85;
+}
+
+/* Fieldstamp ("Get Lost in Unknown Shores") at bottom of Column 1 */
+.us-fieldstamp {
+  width: 122px;
+  margin: 12px 0 0 2px;
+}
+.us-fieldstamp a {
+  display: block;
+  padding: 0;
+  min-height: 0;
+}
+.us-fieldstamp a:hover {
+  transform: none;
+}
+.us-fieldstamp-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.us-fieldstamp-mark {
+  display: block;
+  width: 116px;
+  height: 63px;
+  background: url("../assets/canon/get_lost_footer.webp") center / contain no-repeat;
+  font-size: 0;
+  color: transparent;
+}
+.us-fieldstamp-caption {
+  display: block;
+  margin-top: 2px;
+  font-family: "IM Fell English SC", "Cinzel Decorative", Georgia, serif;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: 0.045em;
+  color: #302219;
+}
+
+/* ==========================================================================
+   3. EXACT ARTICLE LIKE & FOLLOW WORLD + LEGAL COLOPHON (EVERY PAGE)
+   ========================================================================== */
+.us-page-colophon {
+  max-width: 1240px;
+  margin: 42px auto 0;
+  padding: 24px clamp(18px, 3vw, 40px) 10px;
+  border-top: 1px solid rgba(217, 167, 111, 0.24);
+}
+.us-article-actions {
+  margin: 0 auto 14px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px 26px;
+}
+.us-action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 6.5rem;
+  min-height: 44px;
+  padding: 0.32rem 0.9rem;
+  border: 0;
+  background: linear-gradient(90deg, transparent, #a67d56, transparent) center bottom / 82% 1px no-repeat;
+  color: #e2c49e;
+  font-family: "Cardo", "EB Garamond", Georgia, serif;
+  font-size: 1.02rem;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 0.035em;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.18s ease, background-size 0.18s ease;
+}
+.us-action-btn:hover,
+.us-action-btn:focus-visible {
+  color: #ffe3b8;
+  background-size: 100% 1px;
+}
+.us-action-btn.is-liked {
+  color: #f6c892;
+}
+.us-action-btn svg {
+  width: 15px;
+  height: 15px;
+  fill: currentColor;
+  flex: none;
+}
+
+/* ==========================================================================
+   4. EXACT VERBATIM COPYRIGHT, ART DISCLAIMER & SRD 5.2.1 BLURB (EVERY PAGE)
+   ========================================================================== */
+.us-legal-block {
+  max-width: 1020px;
+  margin: 4px auto 0;
+  padding: 6px 0 8px;
+  text-align: center;
+  color: rgba(235, 224, 206, 0.78);
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 0.92rem;
+  line-height: 1.52;
+}
+.us-legal-block p {
+  margin: 0 0 6px;
+}
+.us-legal-block a {
+  color: #d9a76f;
+  text-decoration: underline;
+  text-decoration-color: rgba(217, 167, 111, 0.45);
+  text-underline-offset: 2px;
+}
+.us-legal-block a:hover {
+  color: #ffe0a5;
+}
+.us-legal-farewell {
+  margin-top: 10px !important;
+  font-style: italic;
+  color: rgba(241, 207, 165, 0.82);
+  letter-spacing: 0.03em;
+}
+
+/* ==========================================================================
+   5. OFFICIAL UNKNOWN SHORES BOTTOM FOOTER BAR
+   ========================================================================== */
+.shared-site-footer {
+  position: relative;
+  z-index: 20;
+  isolation: isolate;
+  box-sizing: border-box;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  margin-top: 22px;
+  padding: 1rem clamp(0.9rem, 2.8vw, 2.4rem) 1.15rem;
+  gap: 0.4rem;
+  color: #f3dfc5;
+  background: rgba(8, 16, 22, 0.94);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid rgba(190, 147, 97, 0.34);
+  font-family: "Cinzel", "Marcellus", Georgia, serif;
+  text-align: center;
+}
+.shared-footer-mark {
+  display: grid;
+  justify-items: center;
+  gap: 0.15rem;
+  padding: 0.15rem 0.5rem;
+  text-decoration: none;
+}
+.shared-footer-mark img {
+  display: block;
+  width: 5.5rem;
+  height: auto;
+}
+.shared-footer-mark span {
+  font: 700 0.6rem/1.35 "Cinzel", "Marcellus", Georgia, serif;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #f1cfa5;
+}
+.shared-footer-group {
+  width: min(100%, 54rem);
+}
+.shared-footer-group ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.05rem clamp(0.6rem, 1.9vw, 1.55rem);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.shared-site-footer .shared-footer-group a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  font: 600 0.69rem/1.25 "Cinzel", "Marcellus", Georgia, serif;
+  letter-spacing: 0.075em;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.shared-footer-group:last-child a {
+  color: #f6c892;
+}
+
+@media (min-width: 1080px) {
+  .shared-site-footer {
+    grid-template-columns: auto minmax(0, max-content) minmax(0, max-content) minmax(0, max-content);
+    justify-content: space-between;
+    align-items: center;
+    column-gap: clamp(1rem, 2vw, 2rem);
+    padding-block: 0.55rem 0.65rem;
+    text-align: left;
+  }
+  .shared-footer-group {
+    width: auto;
+    min-width: 0;
+  }
+  .shared-footer-group ul {
+    justify-content: flex-start;
+    column-gap: clamp(0.7rem, 1.2vw, 1.15rem);
+  }
+}
+
+@media (max-width: 960px) {
+  .shared-site-bar {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.2rem 0.65rem;
+  }
+  .shared-site-primary {
+    width: 100%;
+  }
+  .shared-site-primary ul {
+    position: static;
+    width: auto;
+    min-width: 0;
+    margin: 0 0 0.4rem;
+  }
+  .world-navigation-palette-trigger {
+    top: auto;
+    bottom: 16px;
+    left: 12px;
+    width: 72px;
+    height: 72px;
+  }
+  #world-navigation-sidebar {
+    top: auto;
+    bottom: 96px;
+    left: 12px;
+    max-height: calc(100vh - 120px);
+  }
+}
+
+@media (max-width: 520px) {
+  .us-compass-links {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .us-compass-group:first-child {
+    grid-row: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .world-navigation-palette-trigger img {
+    animation: none !important;
+  }
+}

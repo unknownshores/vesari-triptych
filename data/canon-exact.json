@@ -1,0 +1,1634 @@
+{
+  "silentDark": {
+    "title": "The Silent Dark",
+    "subtitle": "Stillness Between Worlds",
+    "canonicalUrl": "https://www.worldanvil.com/w/unknownshoresrpg/a/the-silent-dark-location",
+    "breadcrumb": [
+      "Unknown Shores",
+      "Metaphysics & Cosmology",
+      "The Planes of Existence",
+      "The Silent Dark"
+    ],
+    "coverImage": "assets/canon/silent_dark_cover.jpeg",
+    "coverDepth": "assets/depth/silent_dark_cover_depth.png",
+    "sigil": "assets/canon/goddess_sigil.png",
+    "sidebarFacts": [
+      {
+        "label": "Type",
+        "value": "Plane of Existence"
+      },
+      {
+        "label": "Alternative Name",
+        "value": "The Dark"
+      },
+      {
+        "label": "Ruler / Owner",
+        "value": "The Goddess Vesari"
+      },
+      {
+        "label": "Category",
+        "value": "The Planes of Existence"
+      }
+    ],
+    "related": [
+      {
+        "title": "Vesari",
+        "subtitle": "Children Of The Goddess",
+        "type": "Species",
+        "href": "the-vesari.html",
+        "canonicalUrl": "https://www.worldanvil.com/w/unknownshoresrpg/a/vesari-species"
+      },
+      {
+        "title": "The Goddess Vesari",
+        "subtitle": "Mother Of Cats",
+        "type": "Character",
+        "href": "goddess-vesari.html",
+        "canonicalUrl": "https://www.worldanvil.com/w/unknownshoresrpg/a/the-goddess-vesari-person"
+      }
+    ],
+    "pages": [
+      {
+        "page": 1,
+        "heading": "Stillness Between Worlds",
+        "quote": {
+          "text": "\"Draw the curtains, bolt the door and dismiss the servants. Now, my dear lord, what do you propose we do about the cat?\"",
+          "author": "The Quiet Court, Act III, Scene II"
+        },
+        "paragraphs": [
+          "Consider the cat sitting upon your windowsill.",
+          "It has been there for much of the afternoon, apparently content to watch the comings and goings of the household. Occasionally, it turns its head toward a conversation. It closes its eyes when you approach and opens them again when you leave.",
+          "You pay it little attention.",
+          "Then, quite unexpectedly, it is gone.",
+          "The windows are closed. The doors are shut. There are no openings through which it might have escaped, and yet a thorough examination of the room reveals no cat.",
+          "Somewhere, beyond the familiar boundaries of your world, a small creature has found itself a comfortable place in the darkness.",
+          "It may even be thinking about something you said.",
+          "There exists a plane known to remarkably few of the inhabitants of creation. It has no cities, mountains, rivers or stars. No roads cross its seemingly immeasurable expanse, and no cartographer has ever produced a meaningful representation of its geography. There are no permanent landmarks by which a traveler might establish their position.",
+          "There is simply darkness.",
+          "It is not, however, the darkness of a forgotten crypt, nor the cold emptiness that lies between distant stars. It is a warm and comfortable darkness, filled with fleeting shadows and the quiet presence of others. It is a place of rest, companionship and contemplation, where the troubles of the worlds outside seem wonderfully distant.",
+          "This is the Silent Dark, the realm of the Goddess Vesari and the inheritance of her children."
+        ],
+        "art": {
+          "src": "assets/canon/silent_dark_cover.jpeg",
+          "depth": "assets/depth/silent_dark_cover_depth.png"
+        },
+        "subchapter": null
+      },
+      {
+        "page": 2,
+        "heading": "The Embrace of the Goddess",
+        "quote": {
+          "text": "\"You will find no temples in the Silent Dark. What child needs a temple to rest in the embrace of its mother?\"",
+          "author": "Master Osso, Nekomancer Sage of Ryoki Forest"
+        },
+        "paragraphs": [
+          "According to the oldest recitations of the Poets, the Silent Dark came into existence following the Goddess's ancient confrontation with an Elder Eldritch Horror. From her destroyed adversary, Vesari tore a fragment of the primordial darkness that had existed before the ordered worlds and shaped it according to her will.",
+          "Her victory had come at a terrible cost. In its final moments, the creature had laid a curse upon the Goddess and her children, forever dividing the feline people.",
+          "Those who retained their intelligence and speech were marked by the division of their tails. Those who retained their familiar appearance were deprived of the understanding they had once possessed. Even the Goddess herself was denied the power to restore what had been taken from them.",
+          "The Silent Dark was her answer.",
+          "Whatever the circumstances of their lives, wherever they might wander and however cruelly they might be received, her children would always have somewhere to go.",
+          "Within the Silent Dark, neither hunger nor thirst troubles them. They experience the contentment of having eaten well, the comfort of warmth and the security of a place where they need not remain constantly vigilant. Injuries mend more readily, and with sufficient rest, disease and poison lose their hold upon the body.",
+          "Curses, however, remain.",
+          "The passage of age also ceases within the Silent Dark. A cat may remain there for as long as it wishes without growing older, although the years continue to pass throughout the worlds beyond. Upon returning, its natural life resumes.",
+          "There is no penalty for remaining within the Silent Dark. Its comforts do not diminish the mind, nor does its darkness steal memories. The Goddess did not fashion this place to take anything further from her children.",
+          "She fashioned it to give them something that no other power could take away.",
+          "A home."
+        ],
+        "art": {
+          "src": "assets/silent-dark-rest.png",
+          "depth": "assets/depth/silent_dark_rest_depth.png"
+        },
+        "subchapter": null
+      },
+      {
+        "page": 3,
+        "heading": "The Nature of the Silent Dark",
+        "quote": {
+          "text": "\"I asked him what lay beyond the darkness. He looked at me for a rather long time before asking what lay beyond the inside of my house. I am reasonably certain he was making fun of me.\"",
+          "author": "Edmund Vellacourt, from his private journals"
+        },
+        "paragraphs": [
+          "The Silent Dark possesses little that would be recognizable as conventional geography. It is an ethereal expanse of darkness, warmth and shifting shadows. Its inhabitants speak of movement and presence, of finding companionship or withdrawing into solitude, yet such descriptions bear little resemblance to the movement of creatures through ordinary physical space.",
+          "There are no permanent settlements within it. Neither the Poets nor the Nekomancers maintain temples, libraries or repositories there. The elaborate shrines and religious institutions of the diaspora exist upon the worlds their kind inhabit, not within the realm of their Goddess.",
+          "The Silent Dark requires none of these things.",
+          "A Vesari may enter seeking solitude and find precisely that. Another may encounter members of its kind and spend considerable time in conversation. Family members separated by the circumstances of their lives may find companionship within the darkness, even when the worlds in which they dwell are unimaginably distant from one another.",
+          "Mundane cats are equally at home there.",
+          "Communication between them and their more articulate kin becomes considerably easier within the Silent Dark, although the limitations imposed by the ancient curse remain. The single tailed children of the Goddess do not regain their speech or former understanding. They communicate through the familiar expressions of feline instinct, conveying danger, comfort, affection, curiosity and the simple concerns of their daily lives.",
+          "To the Goddess, these expressions are no less meaningful than the most elaborate philosophical discourses of the Poet Laureates.",
+          "Time within the Silent Dark is a subject of considerable interest to the more academically inclined Vesari. Its passage is experienced differently from that of the worlds outside, although it does not interrupt or reverse the passage of time elsewhere.",
+          "The worlds continue to turn. Civilizations rise and fall. Seasons change, and those who remain outside grow older.",
+          "The cat sleeping within the darkness does not."
+        ],
+        "art": {
+          "src": "assets/canon/silent_dark_cover.jpeg",
+          "depth": "assets/depth/silent_dark_cover_depth.png"
+        },
+        "subchapter": null
+      },
+      {
+        "page": 4,
+        "heading": "The Children and the Visitors",
+        "quote": {
+          "text": "\"You may teach another creature how to find the doorway, apprentice. You cannot teach it how to be the child of the Goddess.\"",
+          "author": "Nekomancer Sage Kesharu, Instructions to an Apprentice"
+        },
+        "paragraphs": [
+          "The Silent Dark belongs to two peoples.",
+          "The Vesari and the mundane domestic cats.",
+          "Both are children of the Goddess, and both possess an innate connection to her realm. Neither requires instruction in magic, divine favor earned through service or permission from a member of the clergy to enter it.",
+          "The same cannot be said of other feline creatures.",
+          "The great cats of the wilderness, including lions, tigers and their various kin, are regarded by the Vesari with a curious mixture of familiarity and unease. However similar they may appear in certain respects, they are not children of the Goddess and do not possess the inheritance she bestowed upon her own kind.",
+          "The Greymalkin represent a particularly interesting exception.",
+          "Though superficially resembling the mundane children of Vesari, the Greymalkin are an entirely distinct magical species. Their intelligence, speech and understanding of magic permit them to associate with the Vesari on terms considerably different from those of ordinary cats. Through instruction, a Greymalkin may learn how to enter the Silent Dark.",
+          "It enters, however, as a visitor.",
+          "The blessings of the Goddess do not extend to it. It cannot avail itself of the restorative properties of the realm, escape the passage of age or use the darkness as a means of traveling between worlds. It must eventually depart through the same place from which it entered.",
+          "Consequently, the Silent Dark holds relatively little appeal for most Greymalkin.",
+          "Whether other intelligent feline peoples might similarly learn to enter the realm remains a matter of considerable disagreement. The Nekomancers maintain that creatures such as the Tabaxi may possess the necessary potential. The Poets are considerably less inclined to entertain the possibility.",
+          "Neither has yet produced a convincing example."
+        ],
+        "art": {
+          "src": "assets/canon/vesari_img_13.jpeg",
+          "depth": "assets/depth/vesari_cover_depth.png"
+        },
+        "subchapter": null
+      },
+      {
+        "page": 5,
+        "heading": "The Ways Between Worlds",
+        "quote": {
+          "text": "\"She told me that the distance between one world and another was of no consequence. The difficulty, apparently, was knowing which way to turn.\"",
+          "author": "Sister Eliana Vey, Church of Kalina, personal correspondence"
+        },
+        "paragraphs": [
+          "To the children of Vesari, the Silent Dark is considerably more than a sanctuary. It is also a means by which they may travel throughout creation.",
+          "A cat that enters the darkness need not emerge in the same place from which it departed. It may return to a familiar rooftop, a distant temple, the home of a loved one or even another world entirely. The physical distance separating these places has no bearing upon the journey.",
+          "There is, however, a limitation.",
+          "The cat must know the way.",
+          "It may have visited its destination previously, or another member of its kind may have conveyed the knowledge necessary to reach it. Without such knowledge, the destination remains beyond its reach.",
+          "The manner in which a cat navigates the Silent Dark is instinctive rather than scholarly. It bears considerable resemblance to the remarkable ability of ordinary cats to return to familiar places despite having been carried enormous distances from them.",
+          "A Vesari need not understand the greater workings of planar travel to find its way home any more than a bird must understand the movement of the stars to find its way south.",
+          "The implications of this ability have not been lost upon the various powers of creation.",
+          "The genies, demons, devils and rakshasas have particular reason to regard the children of Vesari with suspicion. A chamber may be sealed, a fortress guarded and a palace surrounded by considerable magical protections. Yet the ordinary precautions taken against intruders may prove entirely insufficient where a cat is concerned.",
+          "Only magic specifically capable of preventing travel between planes can reliably interfere with this aspect of their divine inheritance.",
+          "The knowledge of a particular destination may therefore be an exceptionally valuable secret. A Vesari that knows the way to a distant world possesses something that another may spend much of its life searching for.",
+          "It is little wonder that her children are so interested in discovering things that others would prefer remain unknown."
+        ],
+        "art": {
+          "src": "assets/canon/vesari_img_09.jpeg",
+          "depth": "assets/depth/vesari_cover_depth.png"
+        },
+        "subchapter": null
+      },
+      {
+        "page": 6,
+        "heading": "Secrets",
+        "quote": {
+          "text": "\"I looked up from my correspondence to discover four cats sitting across the room, all watching me with an intensity I found rather unnerving. I could almost forgive the staring. It was when I stopped writing and they all tilted their heads that I began to worry.\"",
+          "author": "Edmund Vellacourt, from his private journals"
+        },
+        "paragraphs": [
+          "The Silent Dark is also a place of religious communion.",
+          "The children of Vesari possess an instinctive fascination with secrets. They watch, listen and investigate, often pursuing something merely because another creature has gone to considerable lengths to conceal it.",
+          "What they discover may be offered to the Goddess.",
+          "The significance of a secret is not necessarily determined by its apparent importance. The private affairs of an otherwise unremarkable merchant may be of as much interest to the Goddess as the hidden deliberations of an ancient king.",
+          "It is the nature of the discovery that distinguishes it from ordinary knowledge. Someone intended for a thing to remain unknown, and one of her children discovered it.",
+          "Within their temples and shrines, the Vesari may offer these discoveries through prayer, song, dance and religious ceremony. They may likewise offer them through dreams or through a simple act of will within the Silent Dark.",
+          "There is no requirement that a secret be spoken aloud, written down or disclosed to another member of the diaspora.",
+          "Its recipient is the Goddess.",
+          "Even mundane cats participate in this practice. Their offerings are necessarily conveyed differently from those of their more articulate kin. The location of food, the presence of danger, the security of a particular place or the behavior of those with whom they share their lives may all constitute discoveries worthy of their mother's attention.",
+          "She receives them with equal affection.",
+          "Why the Goddess gathers secrets, what she does with them and whether there exists some greater purpose behind their accumulation remain subjects of endless speculation among the Poets.",
+          "The Goddess herself has offered no explanation.",
+          "Or perhaps she has.",
+          "And perhaps that, too, is a secret."
+        ],
+        "art": {
+          "src": "assets/silent-dark-cats.png",
+          "depth": "assets/depth/silent_dark_cats_depth.png"
+        },
+        "subchapter": {
+          "heading": "Those Who Have Gone Before",
+          "quote": {
+            "lines": [
+              "\"Tell me, Master, where do we go when we die?\"",
+              "\"Why, home, of course.\"",
+              "\"And how do you know that?\"",
+              "\"My dear child, that is precisely what your instructor has spent the better part of his life trying to prove.\""
+            ],
+            "author": "The Last Lesson of Tameri, a Vesari theatrical work"
+          },
+          "paragraphs": [
+            "The Silent Dark is not regarded simply as the afterlife of the feline people.",
+            "It is a realm inhabited principally by the living, who come and go throughout the course of their lives. Nevertheless, the Poets have long maintained that when the children of the Goddess die, they eventually return to her embrace.",
+            "The precise nature of that return remains uncertain.",
+            "Some Poets contend that the fleeting shadows perceived within the Silent Dark are the presence of those who have gone before. Others believe that the dead exist there in some form beyond the understanding of the living. Such possibilities have produced an extraordinary body of religious and philosophical discourse.",
+            "The Nekomancers have approached the matter somewhat differently.",
+            "Their ancient discipline permits them to communicate with the dead, and the unusual nature of the Silent Dark provides fertile ground for their investigations. Physical remains are frequently necessary to establish communication with certainty, although sufficiently accomplished Nekomancer Sages may dispense with such requirements.",
+            "The testimony obtained from the dead has yet to settle the matter to the satisfaction of either tradition.",
+            "The Poets continue to interpret.",
+            "The Nekomancers continue to investigate.",
+            "Meanwhile, the living continue to enter the darkness, finding comfort in the belief that whatever awaits them beyond the conclusion of their mortal lives, they shall not be beyond the reach of their mother."
+          ],
+          "art": {
+            "src": "assets/silent-dark-rest.png",
+            "depth": "assets/depth/silent_dark_rest_depth.png"
+          }
+        }
+      },
+      {
+        "page": 7,
+        "heading": "The Presence of the Goddess",
+        "quote": {
+          "text": "\"She was sleeping, I think. Or perhaps I was sleeping. I remember that it was warm, and that for a little while there were nine tails where there should have been three.\"",
+          "author": "Nashara, an account recorded by Poet Laureate Meraset"
+        },
+        "paragraphs": [
+          "Whether Vesari presently dwells within the Silent Dark is another of the great unanswered questions of her people's religion.",
+          "Many Poets believe that the Goddess continues to wander creation, following her ancient curiosity into places where even the Elder Gods seldom venture. Others insist that she never truly departed the realm she fashioned for her children.",
+          "There are those who claim to have encountered her in dreams while resting within the Silent Dark. Their accounts are examined, questioned and debated with considerable enthusiasm by Poets and Nekomancers alike.",
+          "Some describe little more than a fleeting sense of presence. Others speak of the unmistakable image of their mother, appearing as a great feline with sandy golden fur, a white chest and nine tails.",
+          "No universally accepted account has established her present whereabouts.",
+          "Yet her children continue to receive her blessings. The Silent Dark remains warm, her protection endures and the offerings made in her name continue to be received.",
+          "Perhaps the whereabouts of the Goddess are not nearly as important as the simple certainty that wherever her children may wander, there remains a place in creation where they are loved.",
+          "The next time you find yourself alone in a room with a cat, consider the possibility that it is not nearly as confined by those four walls as you are.",
+          "Consider, too, what you might have said in its presence.",
+          "After all, it may have somewhere rather interesting to take that information."
+        ],
+        "art": {
+          "src": "assets/canon/goddess_p10.png",
+          "depth": "assets/depth/goddess_p10_depth.png"
+        },
+        "subchapter": null
+      }
+    ]
+  },
+  "vesari": {
+    "title": "Vesari",
+    "subtitle": "Children Of The Goddess",
+    "canonicalUrl": "https://www.worldanvil.com/w/unknownshoresrpg/a/vesari-species",
+    "breadcrumb": [
+      "Unknown Shores",
+      "Dungeons & Dragons",
+      "Character Options",
+      "Species",
+      "Vesari"
+    ],
+    "coverImage": "assets/canon/vesari_cover.jpeg",
+    "ornament": "assets/canon/wa_ornament.png",
+    "sidebarQuote": {
+      "text": "“If a cat’s paying attention to you, you’ve already missed something. Best hope it wasn’t important.”",
+      "author": "Takina Gelomore, Regent of the Word, Tower of Glass"
+    },
+    "sidebarFacts": [
+      {
+        "label": "Scientific Name",
+        "value": "Felis Multicauda"
+      },
+      {
+        "label": "Lifespan",
+        "value": "20-30 years"
+      },
+      {
+        "label": "Average Height",
+        "value": "9-12in"
+      },
+      {
+        "label": "Average Weight",
+        "value": "8-14lbs"
+      },
+      {
+        "label": "Average Length",
+        "value": "30-48in"
+      },
+      {
+        "label": "Geographic Distribution",
+        "value": "Aerith"
+      }
+    ],
+    "related": [
+      {
+        "title": "The Goddess Vesari",
+        "subtitle": "Mother Of Cats",
+        "type": "Character",
+        "href": "goddess-vesari.html",
+        "canonicalUrl": "https://www.worldanvil.com/w/unknownshoresrpg/a/the-goddess-vesari-person"
+      },
+      {
+        "title": "The Silent Dark",
+        "subtitle": "Stillness Between Worlds",
+        "type": "Geographic Location",
+        "href": "silent-dark.html",
+        "canonicalUrl": "https://www.worldanvil.com/w/unknownshoresrpg/a/the-silent-dark-location"
+      },
+      {
+        "title": "Nekomancy",
+        "subtitle": "The Ancient Magic Of The Vesari",
+        "type": "Physical / Metaphysical Law",
+        "href": "https://www.worldanvil.com/w/unknownshoresrpg/a/nekomancy-law",
+        "canonicalUrl": "https://www.worldanvil.com/w/unknownshoresrpg/a/nekomancy-law",
+        "external": true
+      }
+    ],
+    "pages": [
+      {
+        "page": 1,
+        "heading": null,
+        "quote": {
+          "text": "“Nothing that quiet is ever harmless.”",
+          "author": "Elan Dakon, 3rd Expeditionary Company, Duchy of Lyanmar"
+        },
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_01.jpeg",
+            "w": 816,
+            "h": 1456,
+            "shape": "tall"
+          }
+        ],
+        "paragraphs": [
+          "They are very easy to overlook at first.",
+          "A small shape at the edge of a rooftop. A quiet presence beneath a table. A pair of eyes watching from the darkness beneath a staircase. Throughout countless worlds, such things are dismissed without a second thought. A cat is a cat, after all.",
+          "Or so one would reasonably assume.",
+          "There are moments, however, when that assumption begins to fail. The animal seems unusually attentive to a conversation. Its expression suggests something approaching amusement. Its gaze moves from one speaker to another with the unmistakable manner of someone following an argument. And should one look particularly closely, there may be several tails moving independently behind it.",
+          "Then it speaks.",
+          "The Vesari are a remarkably ancient and widely dispersed people whose outward appearance differs little from that of the ordinary domestic cat. They possess between two and eight tails, are capable of speech and reason, and practice many of the same arts, sciences and magical disciplines as the other intelligent peoples of creation. Their civilization extends across countless worlds and planes, united not by borders, governments or sovereigns, but by their common ancestry and devotion to their mother, the Goddess Vesari.",
+          "They have inherited much of her nature."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 2,
+        "heading": null,
+        "quote": null,
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_02.jpeg",
+            "w": 1456,
+            "h": 816,
+            "shape": "wide"
+          }
+        ],
+        "paragraphs": [
+          "Curiosity is perhaps their most recognizable characteristic. A closed door, a whispered conversation or a question deliberately left unanswered can prove almost irresistible to a Vesari. They possess a particular fascination with secrets, often pursuing them without any immediate concern for their apparent importance. What matters is that somebody, somewhere, thought something worth concealing.",
+          "And secrets are sacred things.",
+          "Those gathered by her children may be offered to the Goddess through prayer, ceremony or communion within her realm, the Silent Dark. What she does with these offerings remains a subject of considerable theological speculation, although most Vesari are perfectly content to leave such matters to those who enjoy arguing about them.",
+          "There is, after all, considerably more to life than theology.",
+          "Vesari are affectionate and devoted parents, territorial neighbors, enthusiastic scholars, demanding companions and occasionally insufferable individuals. They form enduring friendships and cherish their family bonds. They possess ambitions, prejudices, jealousies and personal shortcomings as readily as any human. Their independence should not be mistaken for an inability to love, nor their curiosity for an absence of compassion."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 3,
+        "heading": null,
+        "quote": null,
+        "images": [],
+        "paragraphs": [
+          "Among their kind are two particularly distinguished intellectual traditions. The Poets preserve their history, contemplate the mysteries of creation and seek meaning in the events that shape their existence. The Nekomancers pursue truth through the ancient magical teachings of their Goddess, frequently consulting those who have long since departed the mortal world.",
+          "The two seldom agree upon anything of consequence, save their devotion to the Goddess and the preservation of their people.",
+          "Their reputation throughout creation is extraordinarily varied. In some civilizations, the Vesari are respected scholars, welcome companions and trusted advisors. In others, they are regarded as dangerous spies, practitioners of unsettling magic or creatures whose presence is sufficient cause for alarm. There are worlds upon which their kind have suffered terrible persecution and others where they are afforded the protection ordinarily reserved for sacred beings.",
+          "Consequently, a Vesari learns early in life the value of discretion. Their tails may be concealed, their intelligence disguised and their presence deliberately overlooked. Small symbols upon walls and doorways may identify places of sanctuary to those who understand their meaning. Entire communities may exist within a city whose inhabitants remain utterly unaware of them.",
+          "Yet wherever they wander, however distant their travels or hostile their surroundings, the children of Vesari are never entirely without a home. The Silent Dark remains open to them, a warm and comforting refuge beyond the boundaries of the worlds they inhabit.",
+          "And somewhere among the innumerable secrets of creation, their Goddess is said to be wandering still.",
+          "The next time you find a cat sitting quietly nearby while you discuss something of a particularly private nature, you might consider how closely it appears to be listening.",
+          "You might also count its tails."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 4,
+        "heading": "Anatomy",
+        "quote": {
+          "text": "“No. No, that’s not right. Cats don’t… they don’t have more than one. I saw it. I know what I saw. It moved like it was normal. Like I was the one who didn’t understand.”",
+          "author": "Dockworker’s statement, East Wharf Incident, city of Reliance"
+        },
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_03.jpeg",
+            "w": 806,
+            "h": 1439,
+            "shape": "tall"
+          }
+        ],
+        "paragraphs": [
+          "The Vesari possess the general physical structure of domestic cats. They are not humanoid creatures bearing feline characteristics, but true felines whose anatomy differs remarkably little from that of their mundane kin. Their compact bodies, flexible spines and digitigrade stance afford them considerable agility, balance and precision of movement.",
+          "Their most distinctive physical characteristic is the presence of multiple tails. A Vesari is born with anywhere from two to eight tails, each fully formed, functional and capable of independent movement. Their number remains unchanged throughout life and bears no relation to age, magical ability, social standing or religious accomplishment. Only the Goddess herself possesses nine.",
+          "Though the origin of their tails lies in the ancient curse, the Vesari have long since ceased to regard them as an affliction. They take considerable pride in them, and their movements form an important part of feline expression and communication. Among their own kind, subtle movements of the tails may convey affection, irritation, amusement, apprehension or displeasure without a single word being spoken."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 5,
+        "heading": null,
+        "quote": null,
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_04.jpeg",
+            "w": 1456,
+            "h": 816,
+            "shape": "wide"
+          }
+        ],
+        "paragraphs": [
+          "The forepaws of the Vesari exhibit a form of polydactyly that affords them limited grasping ability. Although they lack the manual dexterity of humanoid peoples, they are capable of manipulating small objects, opening simple mechanisms and making use of tools suited to their anatomy. Through practice, they can accomplish surprisingly delicate tasks, including writing and the manipulation of magical components.",
+          "While naturally quadrupedal, a Vesari can balance upon its hind legs for short periods. This allows it to reach elevated objects, carry small possessions or perform tasks requiring the use of both forepaws. Movement in this posture is considerably less graceful than its natural gait, often resembling a rather deliberate waddle. They generally return to all fours once the task at hand is complete.",
+          "Their musculature favors agility, sudden acceleration and controlled movement. They are accomplished climbers, capable of navigating narrow ledges, unstable surfaces and confined spaces with remarkable ease. They can remain almost perfectly motionless for prolonged periods before moving with the suddenness characteristic of feline predators.",
+          "Coat length, coloration, markings, eye color and physical build vary as widely among the Vesari as they do among ordinary domestic cats. There is no universal appearance beyond their numerous tails. When these are concealed through careful positioning or magical illusion, a Vesari may be virtually indistinguishable from its mundane kin.",
+          "It is perhaps their greatest natural advantage that so few creatures think to question the presence of a cat."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 6,
+        "heading": "Biological Traits",
+        "quote": {
+          "text": "\"Specimen presents as a common feline in all major structures, save for the tails, which are neither vestigial nor redundant. Each is fully integrated, suggesting a design purpose I do not yet understand. Dissection has yielded answers, but not the right ones.\"",
+          "author": "Arcanist Tel Marr, Anatomical Notes, Entry 7"
+        },
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_05.jpeg",
+            "w": 1456,
+            "h": 816,
+            "shape": "wide"
+          }
+        ],
+        "paragraphs": [
+          "Despite their extraordinary origins, the Vesari share much of their biology with ordinary domestic cats. Their size, weight, physical build and coloration vary considerably between individuals. Some possess slender frames suited to climbing and agility, while others are more heavily built. Their coats exhibit the same remarkable diversity of colors, patterns and textures found among their mundane kin.",
+          "The ancient curse that divided the children of the Goddess established a permanent hereditary distinction between the two peoples. Mundane cats cannot give birth to Vesari, nor can Vesari give birth to mundane cats. This division has endured throughout countless generations across the multiverse."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 7,
+        "heading": null,
+        "quote": null,
+        "images": [],
+        "paragraphs": [
+          "Every Vesari is born with between two and eight tails. Their number is determined at birth and does not increase through age, magical development or spiritual accomplishment. Although certain inherited abilities are associated with particular numbers of tails, these distinctions confer no social prestige. An eight tailed Vesari enjoys no greater standing among its kind than one possessing only two.",
+          "Perhaps their most remarkable biological characteristic is their longevity. Under ordinary circumstances, Vesari live between 20 and 30 years. However, determining the actual age of an individual can prove considerably more difficult. Time spent within the Silent Dark does not contribute to physical aging. Consequently, a Vesari that frequently retreats into the realm of the Goddess may live through considerably more years of recorded history than its physical age would suggest.",
+          "Physical differences between males and females are generally subtle and have little bearing upon social standing or cultural expectations. Individual ability, experience, temperament and personal ambition are of considerably greater importance within Vesari society.",
+          "Like their mundane relatives, Vesari are obligate carnivores and require meat to maintain their health outside the Silent Dark. Their metabolic tolerances do, however, exhibit some unusual characteristics. Many possess a remarkable tolerance for alcohol relative to their diminutive size, a trait that has contributed to the considerable popularity of drinking among certain members of their society.",
+          "Perhaps the greatest distinction between the Vesari and their mundane kin remains that which cannot be readily observed through anatomical examination. Their capacity for reason, imagination, abstract thought and magical understanding places them alongside the other intelligent peoples of creation.",
+          "To the Vesari themselves, these qualities are not extraordinary adaptations. They are simply what remains of the inheritance bestowed upon them by their mother, before the curse deprived so many of her children of the same gifts."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 8,
+        "heading": "Growth Rate & Stages",
+        "quote": {
+          "text": "“They grow too fast. One day it’s chasing shadows, the next it’s asking you questions you don’t have answers for.”",
+          "author": "Yasu Taki, court shugenja, Xi'an Empire"
+        },
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_06.jpeg",
+            "w": 848,
+            "h": 1424,
+            "shape": "tall"
+          }
+        ],
+        "paragraphs": [
+          "Vesari develop rapidly, reaching physical and mental adulthood within approximately two years. Their early lives are characterized by an almost insatiable curiosity. Kittens are playful, energetic and remarkably inquisitive, often exhausting the patience of even the most attentive parents with their endless questions and desire to explore.",
+          "The Vesari make exceptionally devoted parents. Despite their independent nature, they place enormous importance upon the welfare and education of their children. The relationship between parent and child is considered a reflection of the relationship between the Goddess and her own children. Affection, protection and guidance are fundamental to family life.",
+          "Within established communities, young Vesari may receive instruction in small communal dens under the guidance of an elder. Here they learn the history of their people, their religious traditions and the dangers they may encounter throughout creation. In places where the Vesari are few in number or must conceal their existence, these responsibilities generally fall upon their parents.",
+          "Upon reaching maturity, young Vesari often leave their immediate families to pursue their own interests. Some undertake apprenticeships, while others begin exploring the worlds around them. Such independence is considered a natural and healthy stage of development. It does not signify the dissolution of familial relationships. Bonds between parents, children and siblings remain deeply valued throughout their lives, and reunions are common wherever circumstances permit."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 9,
+        "heading": null,
+        "quote": null,
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_07.jpeg",
+            "w": 1456,
+            "h": 816,
+            "shape": "wide"
+          }
+        ],
+        "paragraphs": [
+          "A fully matured Vesari may naturally live between 20 and 30 years. Their comparatively long adulthood affords them considerable opportunity to pursue different interests, acquire new skills and accumulate knowledge. An individual may devote decades to a particular subject before abandoning it entirely in favor of some newly discovered fascination.",
+          "Determining the age of a Vesari can be particularly difficult due to the unusual properties of the Silent Dark. Physical aging ceases while within the realm of the Goddess, although time continues to pass throughout creation. Consequently, an individual may have witnessed considerably more history than its physical appearance would suggest.",
+          "As they advance in years, many Vesari become more selective in their pursuits. Some devote themselves to teaching younger generations, while others continue their wanderings with much the same enthusiasm they possessed as kittens. Age does not necessarily diminish their curiosity, although experience may temper their willingness to indulge it.",
+          "Death remains a subject of considerable religious and philosophical discourse. The Poets maintain that all children of the Goddess eventually return to the Silent Dark in some form, while the Nekomancers continue to seek definitive proof of this belief.",
+          "Whatever the truth may be, the prospect of returning to the embrace of their mother affords considerable comfort to the Vesari and those who survive them."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 10,
+        "heading": "Ecology and Habitats",
+        "quote": {
+          "text": "“You ever check a place twice just to be sure you’re not seeing things? I did. Same wall, same hole, same three of them looking back at me like they’d always been there. I know they weren’t.”",
+          "author": "Jarek Holn, shipwright, Saint Sebastian"
+        },
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_08.jpeg",
+            "w": 896,
+            "h": 1344,
+            "shape": "tall"
+          }
+        ],
+        "paragraphs": [
+          "The Vesari have no single native habitat or ancestral homeland within the mortal worlds. Following their dispersal by the Goddess, they established themselves throughout the habitable planes of creation, adapting to an extraordinary variety of environments and civilizations. Their distribution owes as much to their ancient purpose as it does to their natural curiosity and remarkable adaptability.",
+          "Towns and cities are particularly attractive to the Vesari. Aside from providing abundant sources of food and shelter, such places offer nearly endless opportunities for discovery. The affairs of merchants, scholars, priests, criminals and nobility provide considerable entertainment to a naturally inquisitive people. The larger and more complicated a civilization becomes, the more fascinating it generally becomes to the Vesari.",
+          "Their small stature allows them to inhabit portions of settlements that larger peoples seldom consider. Rooftops, rafters, forgotten chambers and narrow passages provide comfortable places from which to observe the surrounding world. An otherwise unremarkable building may conceal the homes of several Vesari families without its occupants ever becoming aware of their presence.",
+          "Outside populated regions, Vesari inhabit forests, coastlines, mountains and other environments capable of supporting their dietary needs. They are accomplished hunters and climbers, although their intelligence and magical abilities afford them considerably more options than those available to ordinary cats."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 11,
+        "heading": null,
+        "quote": null,
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_09.jpeg",
+            "w": 896,
+            "h": 1344,
+            "shape": "tall"
+          }
+        ],
+        "paragraphs": [
+          "Despite their reputation as wanderers, Vesari are naturally territorial creatures. They develop attachments to particular residences, neighborhoods and stretches of wilderness. Familiar surroundings provide comfort, security and opportunities for social interaction. Those who establish permanent homes may maintain them for decades, even while frequently traveling to other worlds.",
+          "Where circumstances permit, Vesari establish communities complete with residences, communal gathering places, places of instruction and temples devoted to the Goddess. The size and visibility of these communities depend considerably upon the attitudes of neighboring civilizations. In regions where their kind are welcomed, they may live openly and participate in the affairs of local society. Elsewhere, entire communities may remain concealed for generations.",
+          "Throughout creation, discreet symbols depicting cats with multiple tails identify places of sanctuary. These may appear as painted markings upon stone walls, small carved figures or other seemingly innocuous decorations. To a passing Vesari, such a symbol may indicate the presence of shelter, companionship and fellow children of the Goddess.",
+          "The holy places of Kalina hold particular significance. Through the ancient understanding between the two goddesses, these places provide sanctuary to Vesari and mundane cats alike. The protection afforded by the Church of Kalina is especially valuable in regions where the Vesari cannot safely reveal themselves.",
+          "Their ability to enter the Silent Dark greatly influences their relationship with their surroundings. Unlike most mortal peoples, the Vesari possess an innate means of withdrawing from the worlds they inhabit. Within the realm of their mother, they may rest without fear of hunger, thirst or the passage of physical age.",
+          "Nevertheless, the Silent Dark does not diminish their desire to establish homes elsewhere. The Vesari remain social and territorial creatures who take considerable pleasure in familiar surroundings, companionship and the comforts of their own residences.",
+          "Their presence throughout creation is not always accidental. The Goddess dispersed her children so that they might observe the worlds and remain vigilant against the terrible things that dwell beyond them. Consequently, Vesari may sometimes be encountered in places where their presence seems particularly unlikely, even to those familiar with their kind.",
+          "There are places where no sensible creature would willingly venture.",
+          "Unfortunately, curiosity has never been an especially sensible thing."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 12,
+        "heading": "Dietary Needs and Habits",
+        "quote": {
+          "text": "“It wouldn’t touch the stew. Just sat there staring until I set out raw meat. Then it ate like it hadn’t in days. After that it drank half my bottle and walked off like it owned the place.”",
+          "author": "Chandler Corros, innkeeper of The Laughing Dragon, Kestenvale"
+        },
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_10.jpeg",
+            "w": 1456,
+            "h": 816,
+            "shape": "wide"
+          }
+        ],
+        "paragraphs": [
+          "Like their mundane relatives, the Vesari are obligate carnivores. Meat constitutes the foundation of their diet, and while they are capable of consuming a variety of other foods, these cannot adequately substitute for their natural dietary requirements.",
+          "Fresh, uncooked meat remains the preferred fare among much of the species. However, centuries of coexistence with other intelligent peoples have introduced the Vesari to an extraordinary variety of culinary traditions. Many develop considerable appreciation for cooked meats, seasoned dishes, broths and regional delicacies. Individual tastes can be remarkably particular, and a Vesari may prove every bit as discerning at the dinner table as the most pretentious aristocrat."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 13,
+        "heading": null,
+        "quote": null,
+        "images": [],
+        "paragraphs": [
+          "Those inhabiting rural environments frequently hunt for themselves, while those residing within towns and cities often acquire their food through trade. In places where they must conceal their intelligence, accepting food from unsuspecting inhabitants provides a convenient means of sustenance, though being mistaken for someone's pet can be a considerable source of indignation.",
+          "Dining is also an important social activity. Families frequently eat together, and gatherings among friends may continue for hours over generous portions of food and drink. Such occasions provide opportunities to exchange stories, discuss recent discoveries and engage in spirited arguments.",
+          "This is particularly true among the Poets, whose scholarly gatherings are as frequently characterized by excessive consumption as they are by intellectual discourse. A gathering of Laureates can spend an entire evening contemplating a single philosophical question, provided sufficient refreshments are available.",
+          "Perhaps most peculiar is the considerable tolerance many Vesari possess for alcohol. Wine, spirits and other intoxicating beverages enjoy considerable popularity among their kind. Their diminutive stature often leads other peoples to underestimate their capacity for drinking, occasionally to the considerable embarrassment of those foolish enough to challenge one.",
+          "Food and drink also hold a place within the religious traditions of the Vesari. Offerings of fresh meat and other favored delicacies may be presented before images of the Goddess alongside flowers, incense and other devotional objects.",
+          "Within the Silent Dark, the Vesari experience neither hunger nor thirst. They remain comfortably nourished throughout their stay in the realm of their mother. This does not, however, diminish their enjoyment of eating and drinking elsewhere.",
+          "For a people so thoroughly consumed by questions concerning the nature of existence, the mysteries of creation and the secrets of the gods, remarkably few are willing to contemplate such things on an empty stomach."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 14,
+        "heading": "Behaviour",
+        "quote": {
+          "text": "“Mark how it watches, still as judgment, then moves as though the moment had already passed it by.”",
+          "author": "The Quiet Court, Act II, Scene IV"
+        },
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_11.jpeg",
+            "w": 816,
+            "h": 1456,
+            "shape": "tall"
+          }
+        ],
+        "paragraphs": [
+          "The behaviour of the Vesari is perhaps best understood through their resemblance to the Goddess herself. They are naturally inquisitive, independent, territorial and considerably more social than their reputation might suggest. Their personalities vary enormously, ranging from affectionate and sociable companions to irritable recluses who regard nearly any interruption as a personal offense.",
+          "Curiosity remains one of their most defining characteristics. An unfamiliar object, an unusual sound or a conversation abruptly interrupted upon their arrival may capture their attention for hours. A particularly intriguing mystery may occupy a Vesari for years. Whether the eventual answer possesses any practical value is often entirely beside the point. There is considerable satisfaction in simply knowing something that was previously unknown.",
+          "Secrets possess a particular attraction. Beyond their religious significance, the discovery of something deliberately concealed presents an intellectual challenge that many Vesari find difficult to resist. Their curiosity can occasionally overcome their better judgment, leading them into circumstances from which even their considerable intelligence and natural agility cannot easily extricate them."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 15,
+        "heading": null,
+        "quote": null,
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_12.png",
+            "w": 1456,
+            "h": 816,
+            "shape": "wide"
+          }
+        ],
+        "paragraphs": [
+          "Despite their restless minds, Vesari are capable of extraordinary patience. They may remain perfectly still for hours while observing something of interest. Their apparent indifference can be remarkably deceptive, and those unfamiliar with their kind frequently mistake attentive observation for simple feline laziness.",
+          "The Vesari are naturally social creatures, although they generally prefer companionship on their own terms. They enjoy conversation, affection, shared meals and the company of familiar individuals. Equally, they appreciate solitude and can become rather disagreeable when denied it. Their desire for independence should never be confused with an inability to form meaningful relationships.",
+          "Their territorial nature extends beyond the simple possession of physical space. A Vesari may become deeply attached to a particular household, family or community, regardless of whether its inhabitants are members of its own species. Threats against those they consider family can provoke an exceptionally fierce response, even from individuals otherwise inclined toward caution and restraint."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 16,
+        "heading": null,
+        "quote": null,
+        "images": [],
+        "paragraphs": [
+          "Their relationship with mundane cats is considerably more complicated. Although both are children of the Goddess, many Vesari find prolonged interaction with their mundane relatives deeply unsettling. The familiar gestures, expressions and habits are all present, yet the intelligence that ought to accompany them is absent. To some Vesari, the experience is rather like encountering a living reminder of everything their people lost to the ancient curse.",
+          "The Vesari possess the same capacity for affection, compassion, resentment, arrogance and cruelty as any other intelligent people. Their scholarly traditions are particularly susceptible to intellectual vanity. Nekomancers and Poets can become extraordinarily protective of their discoveries, dismissive of opposing conclusions and remarkably petty in their disagreements. A dispute between two accomplished scholars may persist for decades without either conceding the smallest point to the other.",
+          "Nevertheless, such rivalries generally become secondary when their people face a genuine threat. The preservation of their kind and their devotion to the Goddess provide a common foundation upon which even bitter intellectual rivals can stand.",
+          "The Vesari are not compelled to spend their lives pursuing the ancient purpose for which their mother dispersed them throughout creation. They possess free will and are entirely capable of choosing their own ambitions. Some become accomplished scholars or practitioners of magic. Others pursue trades, establish families or simply enjoy the comforts of a peaceful existence.",
+          "And sometimes, despite their extraordinary intelligence, ancient heritage and profound understanding of the mysteries of creation, a Vesari simply wants to find a warm place in the afternoon sun and sleep."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 17,
+        "heading": "Social Structure",
+        "quote": {
+          "text": "“You think they’re alone until you notice the others. Not gathered. Just… present. Watching the same thing. Waiting for the same moment.”",
+          "author": "Mara Snow, wandering archivist"
+        },
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_13.jpeg",
+            "w": 959,
+            "h": 959,
+            "shape": "square"
+          }
+        ],
+        "paragraphs": [
+          "Despite their extraordinary distribution throughout creation, the Vesari possess a remarkably strong sense of kinship. Their society is not united beneath a single government, sovereign or religious authority. Rather, it consists of countless independent communities whose organization varies according to their population, surroundings and relationship with neighboring peoples.",
+          "The family remains the foundation of Vesari society. They are exceptionally devoted parents who take considerable pride in the accomplishments of their children. Although young Vesari generally leave their parents upon reaching maturity, familial relationships seldom diminish with separation. Parents, siblings and their descendants may reside upon entirely different planes of existence while maintaining close relationships throughout their lives. Their ability to travel through the Silent Dark makes such arrangements considerably more practical than they might otherwise be.",
+          "The organization of individual communities depends largely upon their circumstances. A small gathering of Vesari living secretly within a hostile civilization may possess little formal leadership, while a larger and more established population may recognize the authority of an elder, an accomplished Nekomancer or a respected Poet. There is no universal system of government, nor does any individual possess authority over the species as a whole.",
+          "Temples devoted to the Goddess frequently serve as important centers of community life. Beyond their religious significance, they provide places where Vesari may gather, renew acquaintances, seek guidance and exchange news. These holy places are afforded considerable respect regardless of the philosophical or scholarly disagreements that might exist among those who visit them."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 18,
+        "heading": null,
+        "quote": null,
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_14.jpeg",
+            "w": 1456,
+            "h": 816,
+            "shape": "wide"
+          }
+        ],
+        "paragraphs": [
+          "Within Vesari society, two particularly distinguished institutions have emerged. The Nekomancers and the Poets occupy positions of considerable influence, although the relationship between them is rather less harmonious than outsiders might expect.",
+          "The Nekomancers are practitioners of the ancient magical traditions bestowed upon their kind by the Goddess. Their pursuit of truth, their understanding of the darker mysteries of creation and their ability to consult the dead afford them considerable respect. Instruction is traditionally conducted through an apprenticeship between a master and a single student. Those who attain sufficient mastery may eventually become recognized among their peers as Sages.",
+          "The Poets represent a somewhat different intellectual tradition. They are historians, philosophers, theologians, storytellers and scholars whose interests extend beyond the discovery of facts to the interpretation of their meaning. Their instruction frequently takes place within small communal dens, where elders educate younger Vesari in history, religion and cultural heritage. Those who pursue the tradition more seriously may undertake an apprenticeship beneath a Laureate.",
+          "A Poet Laureate is traditionally regarded as equal in standing to a Nekomancer Sage. Among the general population, however, Nekomancers tend to enjoy a greater degree of respect, a distinction of which the Poets are painfully aware."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 19,
+        "heading": null,
+        "quote": null,
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_15.jpeg",
+            "w": 1024,
+            "h": 894,
+            "shape": "square"
+          }
+        ],
+        "paragraphs": [
+          "The rivalry between these two traditions is ancient, spirited and occasionally rather childish. Their disagreements frequently arise from the fundamental difference between their respective pursuits. Nekomancers seek truth, while Poets seek ideas. One concerns itself with how something happened and what may happen next, while the other concerns itself with why it happened and why it may happen again.",
+          "Neither institution possesses a universal governing authority. Sages and Laureates frequently gather among their peers to exchange discoveries, present arguments and challenge the conclusions of their colleagues. Such gatherings can become remarkably contentious, particularly when questions arise concerning the boundaries of their respective disciplines.",
+          "Ordinary Vesari are often considerably less interested in these disputes than either institution would care to acknowledge. Most possess ambitions and concerns that have little to do with scholarly distinction. They establish households, pursue occupations, raise families and enjoy the companionship of their neighbors. Neither magical accomplishment nor intellectual prestige is required to become a respected member of a community.",
+          "Although the Vesari value individual freedom, they take the betrayal of their own kind extremely seriously. Those who deliberately endanger their brethren, expose places of sanctuary or cooperate with creatures hostile to the children of the Goddess may face severe punishment. Such matters are generally addressed by the communities involved rather than by any central authority.",
+          "Their independence should not be mistaken for disunity. When confronted by a genuine threat to their people, even the most bitterly opposed Sages and Laureates have demonstrated a remarkable willingness to set aside their differences.",
+          "They may disagree about nearly everything beneath the heavens, but they have never forgotten whose children they are."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 20,
+        "heading": "Average Intelligence",
+        "quote": {
+          "text": "“They’re not just clever. They’re patient. You think it’s just a house cat until it isn’t, and by then it’s already figured you out. That’s the danger. You never know when you’re being watched by something that understands you.”",
+          "author": "Captain Rell Varn, field briefing notes"
+        },
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_16.jpeg",
+            "w": 1456,
+            "h": 816,
+            "shape": "wide"
+          }
+        ],
+        "paragraphs": [
+          "The Vesari possess considerable intellectual aptitude, although their intelligence is perhaps most apparent in their extraordinary curiosity. They have a natural inclination toward discovery, interpretation and the recognition of patterns. Even those without formal education often demonstrate an impressive awareness of their surroundings and an ability to recognize inconsistencies that others might overlook.",
+          "From an early age, Vesari demonstrate a preference for discovering things themselves. Simply providing a young Vesari with an answer seldom satisfies its curiosity. The answer invariably produces another question, which may have little apparent connection to the original subject. Their minds move freely between subjects, occasionally abandoning one inquiry altogether when something more interesting presents itself."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 21,
+        "heading": null,
+        "quote": null,
+        "images": [],
+        "paragraphs": [
+          "This disposition has contributed to the development of a rich intellectual culture. The Vesari have produced accomplished philosophers, theologians, historians and practitioners of magic throughout creation. Their longevity and ability to travel between worlds afford them opportunities to study civilizations, magical traditions and schools of thought that many other scholars could scarcely imagine encountering within a single lifetime.",
+          "The Nekomancers and Poets represent two fundamentally different applications of this intellectual curiosity. The former are concerned primarily with establishing truth through investigation, evidence and the application of their magical knowledge. The latter concern themselves with interpretation, philosophical reasoning and the broader implications of what is known.",
+          "A Nekomancer might devote years to establishing precisely how an ancient civilization met its destruction. A Poet presented with the same information might spend those years contemplating why civilizations repeatedly bring about their own destruction. Both would regard their respective conclusions as the more significant contribution to collective understanding.",
+          "Intellectual accomplishment, however, is no guarantee of wisdom or good judgment. The Vesari are particularly susceptible to intellectual arrogance, and their scholarly circles can be notoriously elitist. An accomplished Sage or Laureate may possess an astonishing understanding of the mysteries of creation while remaining utterly incapable of admitting to a simple mistake.",
+          "Nor should the intellectual achievements of their scholars be taken as representative of every Vesari. Intelligence varies considerably throughout the species, as do ambition, discipline and personal interests. Many ordinary Vesari have little patience for philosophical discourse and would much rather occupy themselves with their families, professions or personal pleasures.",
+          "Their curiosity also presents a considerable weakness. The desire to uncover a secret or resolve an unanswered question can overwhelm otherwise sound judgment. Even experienced Vesari have placed themselves in extraordinary danger for the sake of discovering something that ultimately proved of little consequence.",
+          "For all their intellectual accomplishments, the Vesari remain cats at heart. Their attention can be wonderfully unpredictable, their interests remarkably personal and their fascination with the unknown occasionally disastrous.",
+          "There is an important distinction between possessing the intelligence to recognize danger and possessing the wisdom to leave it alone."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 22,
+        "heading": "Perception and Sensory Capabilities",
+        "quote": {
+          "text": "“They notice what others miss. Not by chance, but by nature. I have seen them react to presences my own senses could not yet confirm. That alone earns them my respect.”",
+          "author": "Corvyn Seinrill, Baron of Areeott"
+        },
+        "images": [],
+        "paragraphs": [
+          "The sensory capabilities of the Vesari closely resemble those of their mundane relatives, although their intelligence allows them to interpret and apply what they perceive with considerably greater sophistication. Their natural senses, combined with their curiosity and patience, make them remarkably accomplished observers.",
+          "Their eyesight is particularly well suited to environments with little illumination. They navigate darkened buildings, narrow passages and unfamiliar surroundings with considerable confidence. They are exceptionally attentive to movement, frequently noticing disturbances that escape the attention of larger peoples.",
+          "Their hearing is similarly acute. Vesari can distinguish faint sounds, isolate individual conversations amid considerable background noise and recognize subtle changes in their surroundings. The movement of something behind a wall, the opening of a distant door or a whispered conversation may attract their attention long before those around them become aware of it.",
+          "Their sense of smell provides another important means of understanding their environment. Scents reveal the passage of other creatures, the presence of unfamiliar individuals and changes within familiar territory. Among their own kind, scent also contributes to the recognition of family members and the interpretation of social behaviour."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 23,
+        "heading": null,
+        "quote": null,
+        "images": [],
+        "paragraphs": [
+          "Much of what outsiders regard as extraordinary perception is simply the result of familiar feline senses being employed by an intelligent mind. A mundane cat may hear something moving beneath the floorboards and investigate out of instinct. A Vesari may hear the same disturbance, recognize its significance and begin considering why something is moving beneath the floorboards in the first place.",
+          "This distinction is particularly apparent in their dealings with other intelligent peoples. Vesari frequently observe changes in expression, posture, tone of voice and conversational habits. A hesitation before answering a question or an apparent contradiction in someone's account can attract their curiosity as readily as an unfamiliar sound.",
+          "There are numerous accounts of Nekomancers perceiving things that cannot readily be explained through ordinary sensory capabilities. Their understanding of the ancient magical teachings of the Goddess allows them to investigate phenomena that lie beyond conventional mortal perception. Such abilities, however, belong to the discipline of Nekomancy and should not be mistaken for natural capabilities possessed by every Vesari.",
+          "Similarly, their ancient purpose does not afford them an infallible awareness of supernatural dangers. They are capable of being deceived, surprised and misled. Their interpretations may be entirely mistaken, particularly when curiosity leads them to discover significance where none actually exists.",
+          "What makes the Vesari particularly effective observers is their willingness to devote considerable attention to things that other creatures readily dismiss. They are content to remain still, listen carefully and wait for something to reveal itself.",
+          "For most creatures, an unexplained noise in the darkness is sufficient reason to leave.",
+          "For a Vesari, it is frequently sufficient reason to stay."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 24,
+        "heading": "Major Language Groups and Dialects",
+        "quote": {
+          "text": "“I don’t care what anyone says, that wasn’t noise. They were going back and forth, like a conversation. Kept circling, stopping, sniffing, answering. If that’s just animal behavior, then I don’t understand animals at all.”",
+          "author": "Seth Nolan, statement to city watch"
+        },
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_17.jpeg",
+            "w": 1456,
+            "h": 816,
+            "shape": "wide"
+          }
+        ],
+        "paragraphs": [
+          "The extraordinary distribution of the Vesari throughout creation has exposed them to countless languages, dialects and forms of communication. They are fully capable of learning and speaking the languages of other intelligent peoples, and those who frequently travel between worlds may acquire an impressive knowledge of foreign tongues.",
+          "Among their own kind, however, spoken language is only one aspect of communication. The Vesari retain the natural expressions, vocalizations and physical gestures characteristic of ordinary cats. Movements of the ears, changes in posture, the positioning of their tails and subtle variations in sound all contribute to an exchange of information that frequently escapes the notice of outsiders.",
+          "Their numerous tails afford them a particularly expressive means of communicating their disposition. Two Vesari engaged in conversation may convey amusement, impatience, affection or disagreement through movements so subtle that an observer might remain entirely unaware of the exchange."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 25,
+        "heading": null,
+        "quote": null,
+        "images": [],
+        "paragraphs": [
+          "These expressions supplement spoken language rather than replace it. Complex philosophical arguments, historical accounts and magical instruction still require the precision afforded by words.",
+          "The Vesari retain the ability to communicate with mundane cats through familiar feline gestures, scents and vocalizations. Such exchanges are limited to comparatively simple concepts, including danger, food, affection, territory and immediate intent. A Vesari cannot engage a mundane cat in an intellectual conversation, regardless of its familiarity with the animal.",
+          "For many Vesari, this remains one of the more unsettling consequences of the ancient curse. Their mundane relatives possess all the familiar mannerisms of their kind, yet lack the intellectual faculties necessary to express themselves beyond these simple exchanges.",
+          "Their dealings with the Greymalkin are considerably different. Despite their separate origins and physical distinctions, the Vesari recognize the Greymalkin as intellectual equals. Communication between them is not restricted to instinctive feline expressions, and their exchanges can encompass matters of considerable philosophical and magical complexity.",
+          "Language also holds particular importance within the traditions of the Poets. Through recitation, storytelling, verse and scholarly discourse, they preserve the histories and teachings of their people. Their mastery of language is regarded not merely as an artistic accomplishment, but as an essential means of exploring and communicating ideas.",
+          "Among the Nekomancers, communication takes on an altogether different significance. Their magical discipline allows them to converse with the dead, extending their pursuit of knowledge beyond the limitations ordinarily imposed by mortality.",
+          "Religious ceremonies frequently incorporate spoken prayers, rhythmic chanting, singing and traditional feline vocalizations. To an unfamiliar observer, such gatherings may sound like little more than a congregation of particularly noisy cats. To the Vesari, however, they are expressions of devotion every bit as meaningful as the hymns and prayers of other peoples.",
+          "The natural feline expressions shared by the Vesari remain recognizable throughout creation, regardless of the languages spoken by individual communities. Consequently, two Vesari raised upon entirely different planes may recognize one another's intentions long before discovering whether they possess a common spoken language.",
+          "There is, after all, remarkably little need to translate the expression of an irritated cat."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 26,
+        "heading": "Common Etiquette Rules",
+        "quote": {
+          "text": "“I don’t know what started it, but it wasn’t random. They circled, stopped, stared, like there were rules I couldn’t see. Then one crossed a line and that was it.”",
+          "author": "Bren Tal, street vendor"
+        },
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_18.jpeg",
+            "w": 1456,
+            "h": 816,
+            "shape": "wide"
+          }
+        ],
+        "paragraphs": [
+          "Much of what constitutes proper etiquette among the Vesari has its foundations in natural feline behaviour. Personal space, territorial boundaries and individual independence are afforded considerable respect. Familiarity does not necessarily grant permission to intrude upon another's privacy, and even close friends and family members recognize the occasional desire to be left alone.",
+          "Silence is rarely considered uncomfortable among the Vesari. Two individuals may spend an entire afternoon in one another's company without exchanging more than a few words. Such companionship is perfectly acceptable and may be regarded as an expression of considerable familiarity and affection. There is little expectation that conversation must accompany every social encounter.",
+          "Hospitality is particularly valued among communities where the Vesari must conceal their existence. Offering food, drink and a safe place to rest to a fellow child of the Goddess is considered an important courtesy. Those who reveal the location of a sanctuary to potentially hostile outsiders violate something considerably more serious than ordinary social etiquette."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 27,
+        "heading": null,
+        "quote": null,
+        "images": [],
+        "paragraphs": [
+          "Despite their fascination with secrets, the Vesari recognize a distinction between curiosity and intrusion. Deliberately embarrassing another, revealing something entrusted in confidence or exploiting knowledge to the detriment of one's kin is generally regarded as reprehensible conduct. Their religious appreciation for secrets does not excuse every means by which one might acquire them.",
+          "Considerable importance is placed upon the proper treatment of elders, Nekomancers and Poets. However, respect does not necessarily imply agreement. Intellectual disagreements are commonplace, and challenging another's reasoning is perfectly acceptable within the appropriate circumstances. Among scholarly circles, failing to defend one's argument adequately may prove considerably more embarrassing than having made an incorrect assertion in the first place.",
+          "The distinction between scholarly discourse and religious observance is particularly important. A Nekomancer and a Poet who have spent an entire afternoon insulting one another's intelligence are expected to conduct themselves with appropriate dignity when entering a temple of the Goddess. Personal disagreements have no place before her likeness, and deliberately disrupting a religious ceremony is considered deeply offensive.",
+          "Among other intelligent peoples, one of the most frequent breaches of etiquette involves treating a Vesari as an ordinary domestic animal. Attempting to pick one up, stroke its fur or otherwise handle it without permission can provoke considerable indignation. Such liberties may be welcomed from trusted companions, but they are rarely appreciated when taken by strangers.",
+          "Vesari etiquette varies considerably between communities and individuals. Those raised among other peoples frequently adopt aspects of the customs and manners of their neighbors, while those inhabiting more isolated communities tend to retain predominantly feline conventions.",
+          "Ultimately, familiarity with the individual remains the most reliable means of determining what constitutes acceptable behaviour. What one Vesari considers an affectionate gesture, another may regard as an intolerable intrusion.",
+          "As with their mundane relatives, the distinction is generally made abundantly clear once the offense has been committed."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 28,
+        "heading": "Common Dress Code",
+        "quote": {
+          "text": "“…is that cat wearing a cape?”",
+          "author": "Elric Dane, market square conversation"
+        },
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_19.jpeg",
+            "w": 816,
+            "h": 1456,
+            "shape": "tall"
+          }
+        ],
+        "paragraphs": [
+          "The Vesari have little inherent need for clothing. Their natural coats provide sufficient protection under most circumstances, and their feline anatomy does not readily accommodate the garments commonly worn by humanoid peoples. Consequently, most Vesari are perfectly comfortable going about their daily affairs without adornment of any kind.",
+          "Their attitudes toward clothing are also influenced by the circumstances in which they live. In regions where their existence remains concealed, even the simplest garment can attract unwanted attention. A scarf or an ornament might distinguish an otherwise unremarkable cat from its mundane relatives, making such accessories a considerable liability in hostile environments.",
+          "Within established Vesari communities, however, personal adornment is considerably more acceptable. Scarves, decorative collars, small pendants, jewelry and simple garments may be worn according to individual preference. Such possessions might hold sentimental, religious or professional significance, although some Vesari simply enjoy the manner in which they look.",
+          "Religious observances provide occasions for more elaborate forms of dress. Decorative garments and devotional ornaments may accompany formal ceremonies within temples of the Goddess. Such attire is an expression of reverence rather than a universal requirement of worship."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 29,
+        "heading": null,
+        "quote": null,
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_20.jpeg",
+            "w": 1456,
+            "h": 816,
+            "shape": "wide"
+          }
+        ],
+        "paragraphs": [
+          "Among Nekomancers and Poets, articles of clothing and personal accessories may reflect professional accomplishments or individual tastes. An accomplished scholar may take considerable pride in presenting an appropriately distinguished appearance, while another of equal standing may regard such concerns as an astonishing waste of time.",
+          "The manufacture of clothing, armor and equipment suited to Vesari anatomy is a specialized craft. Garments must accommodate their quadrupedal movement, considerable flexibility and numerous tails without interfering with their natural agility. Equipment intended to carry personal possessions, scholarly materials or magical implements must likewise account for their limited manual dexterity.",
+          "Vesari living openly among other intelligent peoples occasionally adopt aspects of local fashion. Such choices vary considerably according to the individual, and there is no universal style of dress that identifies the Vesari as a distinct cultural group throughout creation.",
+          "For most, clothing remains a matter of circumstance, practicality and personal preference rather than modesty or social obligation. A Vesari wearing an elaborate embroidered mantle is no more civilized than one wearing nothing at all, although the former may occasionally be inclined to disagree.",
+          "Vanity, it would seem, is hardly exclusive to those who walk upon two legs."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 30,
+        "heading": "Culture and Cultural Heritage",
+        "quote": {
+          "text": "“We had forms once. Patterns. Ways of doing things that meant the same thing no matter where you stood. Now we remember pieces, and argue over what they were for. That is what it means to be scattered.”",
+          "author": "Master Osso, Nekomancer Sage of Ryoki Forest"
+        },
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_21.jpeg",
+            "w": 1792,
+            "h": 2688,
+            "shape": "tall"
+          }
+        ],
+        "paragraphs": [
+          "The cultural heritage of the Vesari is among the most ancient in creation. Unlike civilizations whose identities are rooted in ancestral lands, national boundaries or political institutions, the Vesari derive their collective identity from their divine ancestry, shared history and the relationship they maintain with the Goddess. These foundations have endured despite their dispersal throughout countless worlds and planes of existence.",
+          "Oral tradition remains one of the principal means through which the Vesari preserve their heritage. Stories concerning the Goddess, the ancient curse and the experiences of their ancestors are passed from generation to generation. These accounts frequently contain layers of allegory, philosophical commentary and religious symbolism. Their interpretation has occupied some of the greatest minds among the Vesari for much of recorded history.",
+          "The Poets bear considerable responsibility for preserving these traditions. Their recitations encompass far more than poetry in the conventional sense. They recount histories, preserve religious teachings, explore philosophical questions and contemplate the nature of creation itself. Storytelling is regarded as both an intellectual discipline and an artistic expression, capable of communicating ideas that might otherwise prove difficult to articulate."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 31,
+        "heading": null,
+        "quote": null,
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_22.jpeg",
+            "w": 1456,
+            "h": 816,
+            "shape": "wide"
+          }
+        ],
+        "paragraphs": [
+          "The Nekomancers preserve an altogether different aspect of their cultural inheritance. Their magical traditions descend from the terrible knowledge acquired by the Goddess during her ancient pursuit of the things that dwell beyond creation. Although their practices frequently disturb outsiders, Nekomancy is regarded among the Vesari as a sacred inheritance deserving considerable respect. Its preservation represents an enduring connection to their mother and the circumstances that shaped their existence.",
+          "The relationship between these two traditions has profoundly influenced Vesari intellectual culture. Nekomancers seek truth, while Poets seek ideas. Their disagreements have produced generations of theological discourse, philosophical inquiry and magical investigation. They have also produced generations of astonishingly petty arguments, wounded pride and scholarly rivalries.",
+          "Gatherings of Sages and Laureates can become remarkably exclusive affairs. Participants may spend entire evenings eating, drinking and discussing matters of considerable intellectual complexity. Ordinary Vesari who wander into such gatherings are frequently reminded, sometimes with regrettably little tact, that their presence is neither required nor particularly appreciated."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 32,
+        "heading": null,
+        "quote": null,
+        "images": [],
+        "paragraphs": [
+          "Religion occupies a central place within their cultural heritage. Images of the Goddess, devotional songs, sacred dances, incense and ceremonial offerings remain recognizable throughout much of creation, even where local customs have changed considerably. The discovery and offering of secrets represents a particularly distinctive expression of their faith, reflecting the extraordinary curiosity they inherited from their mother.",
+          "The Silent Dark provides a further connection between otherwise distant communities. Although the realm possesses no permanent settlements or institutions, it remains a shared sanctuary for all children of the Goddess. Its existence affords the Vesari a sense of belonging that transcends their geographical and cultural differences.",
+          "Their relationship with mundane cats also occupies an important, if uncomfortable, place within their heritage. They are not merely animals resembling the Vesari, but fellow children of the Goddess whose intellectual inheritance was taken from them. The presence of ordinary cats throughout creation serves as a constant reminder of the ancient curse and the profound loss suffered by their divine family.",
+          "Local traditions vary enormously. Vesari living among other intelligent peoples frequently adopt aspects of their music, literature, clothing, cuisine and philosophical traditions. These influences are not necessarily regarded as a dilution of their heritage. The acquisition of new knowledge and exposure to unfamiliar ideas are entirely consistent with their nature.",
+          "Nor are all Vesari expected to become scholars, theologians or practitioners of magic. Much of their cultural life exists within ordinary households, where parents recount stories to their children, families gather over meals and friends exchange news of distant places. Affection, companionship and the simple pleasures of domestic life are every bit as much a part of their heritage as the great intellectual traditions of their people.",
+          "For all their differences, the Vesari possess something that neither time nor distance has succeeded in taking from them.",
+          "They remember their mother."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 33,
+        "heading": "Common Customs, Traditions and Rituals",
+        "quote": {
+          "text": "“We are not lost. We are dispersed, as we were meant to be. The forms change, the rituals differ, but the purpose endures in every place we stand and every question we follow.”",
+          "author": "Velira, High Priestess of Vesari Keeper of the Veiled Shrine"
+        },
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_23.jpeg",
+            "w": 816,
+            "h": 1456,
+            "shape": "tall"
+          }
+        ],
+        "paragraphs": [
+          "The customs of the Vesari reflect both their feline nature and their ancient religious heritage. Though their traditions vary considerably throughout creation, certain practices remain recognizable among even the most isolated communities. Many revolve around the acquisition of knowledge, the preservation of familial relationships and the veneration of the Goddess.",
+          "Religious ceremonies among the Vesari can be surprisingly elaborate. Within their temples, the air is frequently heavy with fragrant incense, while images of the Goddess are surrounded by flowers, food, drink and devotional offerings. Worship incorporates rhythmic chanting, singing, traditional feline vocalizations and carefully practiced movements. Participants may bow before her likeness or engage in ceremonial dances accompanied by the recitation of ancient stories and prayers.",
+          "Such ceremonies are treated with considerable reverence. Whatever personal disagreements might exist between those assembled, the sanctity of the temple takes precedence. Even the most argumentative Nekomancers and Poets are expected to conduct themselves with appropriate dignity before the Goddess."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 34,
+        "heading": null,
+        "quote": null,
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_24.jpeg",
+            "w": 1456,
+            "h": 816,
+            "shape": "wide"
+          }
+        ],
+        "paragraphs": [
+          "Among their most distinctive religious practices is the offering of secrets. A Vesari who discovers something previously concealed may dedicate that knowledge to the Goddess through prayer, song, ceremonial observance or private communion within the Silent Dark. These offerings need not concern matters of extraordinary importance. The significance of a secret is for the Goddess to determine, rather than the individual who discovers it.",
+          "The precise nature of this exchange remains a subject of theological discourse. Poets frequently contemplate whether the Goddess guides her children toward particular discoveries, while Nekomancers concern themselves with establishing whether such guidance can be demonstrated. Neither tradition has arrived at a conclusion entirely satisfactory to the other.",
+          "Private worship is equally important. A Vesari need not visit a temple or seek the assistance of a priest to commune with its mother. Prayer may occur before a modest household shrine, during a moment of quiet contemplation or within the comforting embrace of the Silent Dark.",
+          "The most solemn religious observance shared among the Vesari commemorates the ancient battle between their Goddess and the terrible entity responsible for the curse. Unlike many religious celebrations, this occasion is characterized by mournful recitations, subdued chanting and ceremonial dances. It is a remembrance of the suffering endured by their mother and the terrible fate that befell so many of her children."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 35,
+        "heading": null,
+        "quote": null,
+        "images": [],
+        "paragraphs": [
+          "The treatment of the dead also carries considerable cultural and religious significance. The remains of revered ancestors, accomplished scholars and respected members of Vesari communities may be preserved within sacred reliquaries. Nekomancers afford particular respect to the remains of their own kind, recognizing both their spiritual significance and their importance to the pursuit of knowledge concerning death and what may follow it.",
+          "Recitation remains a prominent tradition outside religious observances. Poets gather to recount histories, present philosophical arguments and offer new interpretations of ancient teachings. These gatherings frequently encourage participation, although those involving particularly accomplished Laureates can become considerably less welcoming to individuals deemed intellectually unqualified.",
+          "Family gatherings represent a less formal but equally cherished tradition. The dispersal of relatives across different worlds has done little to diminish the pleasure Vesari take in renewing acquaintances, sharing meals and exchanging stories of their experiences. Their ability to travel through the Silent Dark allows family relationships to endure across distances that would permanently separate most other peoples.",
+          "The marking of sanctuaries is another widespread custom. A painted silhouette of a cat possessing numerous tails, a small carved figure or a stylized feline emblem may identify a place where fellow Vesari can find refuge. Such markings are deliberately unobtrusive, allowing them to remain visible to those who understand their significance without attracting unnecessary attention from others.",
+          "Beyond these shared practices, individual communities maintain their own celebrations, customs and interpretations of religious observance. The Goddess has never demanded absolute conformity from her children, and the extraordinary diversity of their experiences throughout creation has given rise to countless local traditions.",
+          "For the Vesari, devotion is not measured solely through attendance at temples or participation in elaborate ceremonies. It may be expressed through the protection of their kin, the pursuit of understanding, the discovery of a secret or a quiet moment spent in the company of their mother."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 36,
+        "heading": "Common Taboos",
+        "quote": {
+          "text": "“I fed it, ignored it, respected it, didn’t look at it, did look at it. None of it mattered. It decided on its own what was acceptable and I never once understood why.”",
+          "author": "Halren Pike, personal notes"
+        },
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_25.jpeg",
+            "w": 896,
+            "h": 1344,
+            "shape": "tall"
+          }
+        ],
+        "paragraphs": [
+          "Although the Vesari place considerable value upon personal freedom, there are certain transgressions regarded with near universal contempt throughout their kind. Many of these concern the preservation of their people, the sanctity of their religious institutions and the relationship they maintain with the Goddess.",
+          "Foremost among these is the betrayal of their own kind. The Vesari have endured persecution throughout creation, and the survival of countless communities depends upon their ability to maintain secrecy. Deliberately revealing the location of a hidden community, exposing a place of sanctuary or surrendering another Vesari to hostile authorities constitutes an extraordinarily serious offense. Those responsible may face punishments ranging from permanent banishment to execution, depending upon the circumstances and the judgment of the community.",
+          "Of particular concern are those who willingly cooperate with creatures known to harbor hostility toward the children of the Goddess. Demons, devils and rakshasas have earned an especially dreadful reputation among the Vesari. Providing such beings with assistance at the expense of their brethren is regarded as both an act of treachery and a profound religious transgression.",
+          "Heresy among the Vesari is considerably more complicated than outsiders might expect. Questioning religious interpretations, challenging established teachings or disagreeing with the conclusions of a respected theologian does not ordinarily constitute heresy. Were such things punishable offenses, there would scarcely be a Poet or Nekomancer left alive. Heresy instead concerns deliberate contempt for the Goddess, malicious slander against her and the willful embrace of powers hostile to her children."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 37,
+        "heading": null,
+        "quote": null,
+        "images": [],
+        "paragraphs": [
+          "The worship of other deities does not, in itself, constitute a religious offense. The Goddess affords her children considerable freedom in such matters. A Vesari who chooses to devote itself to another deity may become the subject of private amusement or scholarly criticism, but such devotion is not inherently forbidden. Those who serve Kalina are generally spared even this degree of ridicule.",
+          "The desecration of a temple or shrine devoted to the Goddess is regarded as particularly abhorrent. Holy places are considered inviolable, and personal rivalries, philosophical disagreements and disputes between individuals are expected to remain beyond their thresholds. Deliberately disrupting a ceremony or defiling an image of the Goddess can provoke considerable outrage, even among Vesari who rarely participate in formal worship.",
+          "The mistreatment of ancestral remains represents another serious taboo. Although Nekomancers frequently work with the dead, the remains of fellow Vesari are afforded considerable dignity. Desecrating a sacred reliquary or treating the remains of their kin with deliberate contempt is regarded as an offense against both the deceased and those who remember them.",
+          "The practice of Nekomancy itself is not considered taboo. Nevertheless, its practitioners are not afforded unlimited freedom to employ their knowledge as they please. A Nekomancer whose activities threaten the welfare of fellow Vesari may attract the attention of other practitioners. Even accomplished Sages have been known to intervene when one of their own has demonstrated a dangerous disregard for the consequences of their actions.",
+          "The deliberate mistreatment of mundane cats occupies a particularly sensitive place within Vesari society. Although many find their mundane relatives unsettling, they recognize them as fellow children of the Goddess. Their diminished intellectual faculties do not diminish their relationship with their mother, nor do they render them deserving of cruelty.",
+          "Being treated as a mere domestic animal by other intelligent peoples remains a considerable source of indignation. While a Vesari may willingly conceal its intelligence or accept the hospitality of an unsuspecting household, being regarded as another creature's property is an entirely different matter. Their willingness to exploit their resemblance to ordinary cats should never be mistaken for an acceptance of inferiority.",
+          "Ultimately, the Vesari distinguish between offenses against personal dignity, disagreements concerning knowledge and genuine betrayals of their people. They may tolerate arrogance, eccentricity, religious differences and even considerable personal animosity.",
+          "What they are considerably less inclined to forgive is the deliberate suffering of their mother's children at the paws of one of their own."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 38,
+        "heading": "History",
+        "quote": {
+          "text": "“To quote the Poets, we were placed, not born, set gently into a world that had not yet learned to defend itself. Remember this. The things between worlds do not forget, and neither must we.”",
+          "author": "Elder Poet Sala, Ninth Recitation"
+        },
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_26.jpeg",
+            "w": 896,
+            "h": 1344,
+            "shape": "tall"
+          }
+        ],
+        "paragraphs": [
+          "The history of the Vesari begins in an age so ancient that even the histories of the gods offer little indication of its passing. Their origins lie not upon any particular world, but with the emergence of their mother, the Goddess Vesari, one of the Elder Deities born of the primordial potential of creation itself.",
+          "From her maternal nature came her children. They possessed her likeness, her intelligence and much of the extraordinary curiosity that defined her existence. In those earliest days, there was no distinction between the Vesari and the creatures now known throughout creation as ordinary cats.",
+          "It was during this ancient age that the Goddess became aware of terrible beings encroaching upon creation from beyond its boundaries. Her attempts to bring these matters to the attention of the other Elder Deities met with little success. Undeterred, she ventured into the primordial darkness herself, pursuing these entities and acquiring knowledge of things that few among the gods understood.",
+          "Among her encounters was a terrible confrontation with an ancient eldritch being. Though the Goddess succeeded in destroying the creature utterly, its final act was one of extraordinary cruelty. It placed a curse upon her and her children, the consequences of which would forever alter their existence.",
+          "The curse divided her children without distinction or reason. Those who retained their intelligence and capacity for speech found themselves bearing numerous tails, a permanent reminder of what had transpired. The others were deprived of their higher faculties, retaining only the instincts and natural intelligence of ordinary felines. Neither their conduct nor their devotion to their mother had any bearing upon which fate befell them."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 39,
+        "heading": null,
+        "quote": null,
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_12.png",
+            "w": 1456,
+            "h": 816,
+            "shape": "wide"
+          }
+        ],
+        "paragraphs": [
+          "Despite her considerable divine power, the Goddess could not undo what had been done. The curse prevented her from restoring what had been taken from her children.",
+          "From a fragment of the primordial darkness wrested from the creature she had destroyed, the Goddess fashioned the Silent Dark. Within this realm, both her afflicted children and those who retained their intelligence could find comfort, safety and companionship. Neither would ever be denied a place within the embrace of their mother.",
+          "In time, the Goddess dispersed her children throughout the habitable worlds and planes of creation. Their presence would allow her to remain vigilant against the terrible things that dwelt beyond its boundaries. Their natural appearance, extraordinary curiosity and ability to move unnoticed among other creatures made them particularly suited to this purpose.",
+          "It is from this dispersal that much of recorded Vesari history begins.",
+          "Their experiences throughout creation have varied enormously. Upon some worlds, they established enduring relationships with other intelligent peoples, becoming respected scholars, practitioners of magic and trusted companions. Elsewhere, their intelligence and unfamiliar abilities provoked fear and suspicion. Their association with hidden knowledge and their tendency to investigate matters others wished to conceal frequently placed them in considerable danger.",
+          "Some of the darkest accounts preserved within their oral traditions concern worlds where the discovery of their existence led to systematic persecution. Entire populations of Vesari, and sometimes their mundane relatives, were hunted and destroyed. Such events have profoundly influenced the caution with which their kind approaches unfamiliar civilizations."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 40,
+        "heading": null,
+        "quote": null,
+        "images": [],
+        "paragraphs": [
+          "Their encounters with demons, devils and rakshasas have been particularly dreadful. The hostility of these beings toward the children of the Goddess has persisted throughout much of their history, and numerous accounts tell of terrible atrocities committed against their kind.",
+          "There are also accounts of the Goddess intervening personally on behalf of her children. These describe manifestations of such terrible divine wrath that even those who survived them struggled to comprehend what they had witnessed. No such intervention has been reliably recorded for an exceedingly long time, and the reasons for her apparent absence remain a subject of considerable debate.",
+          "Not all their encounters with the divine have been characterized by hostility.",
+          "Among the most cherished accounts preserved by the Poets is that of the Goddess Vesari visiting the Shining Keep of Everdawn, where she sought a private audience with Kalina. What transpired between the two goddesses remains a secret. From that encounter, however, emerged an enduring understanding between them. The holy places of Kalina became sanctuaries for the children of Vesari, and her Church continues to afford them protection wherever circumstances permit.",
+          "Throughout their long history, the Vesari have preserved two distinguished intellectual traditions. The Nekomancers inherited the extraordinary magical knowledge acquired by their mother during her ancient hunts, while the Poets became custodians and interpreters of their religious teachings, histories and philosophical traditions.",
+          "Through these institutions, much of their ancient heritage has survived. Nevertheless, countless accounts have been lost, forgotten or preserved only in fragments. The extraordinary dispersal of their people has produced numerous interpretations of their history, and even their most accomplished scholars frequently disagree upon the meaning of events remembered from the distant past.",
+          "Whether the Goddess continues her ancient pursuit of the things beyond creation, seeks some means of lifting the curse or remains within the Silent Dark is unknown. The Poets have offered innumerable explanations, and the Nekomancers continue to pursue whatever evidence might substantiate them.",
+          "Despite the passage of countless ages, the children of Vesari remain scattered throughout creation. They establish homes, raise families, pursue knowledge and gather secrets. Some devote their lives to the ancient purpose for which their mother dispersed them, while others concern themselves with considerably more ordinary ambitions.",
+          "Yet beneath the differences that have emerged throughout their long existence remains the memory of a time when all cats were as they are.",
+          "And the hope that one day, perhaps, they might be again."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 41,
+        "heading": "Interspecies Relations and Assumptions",
+        "quote": {
+          "text": "“They smile, they listen, they pretend to be small. That’s how they get close. Every one of them is measuring you, weighing you, deciding if you matter. We should have driven them out when we had the chance.”",
+          "author": "High Prefect Sar Keth, Council Address to the Court of Mirrok"
+        },
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_27.jpeg",
+            "w": 928,
+            "h": 1232,
+            "shape": "tall"
+          }
+        ],
+        "paragraphs": [
+          "Few peoples throughout creation possess a reputation as remarkably inconsistent as that of the Vesari. Upon some worlds, they are regarded as sacred creatures, respected scholars and welcome companions. Upon others, they are associated with espionage, forbidden knowledge and unsettling magical practices. There are civilizations that extend considerable hospitality toward their kind and others where merely revealing their existence may result in imprisonment or death.",
+          "Much of this disparity arises from their natural appearance and disposition. Most intelligent peoples are accustomed to regarding cats as harmless animals whose presence requires little consideration. Discovering that one has been listening to private conversations, understands the language being spoken and possesses ambitions entirely its own can be a profoundly unsettling experience.",
+          "The Vesari are well aware of this discomfort and frequently exploit it. Nevertheless, their relationships with other intelligent peoples are not exclusively motivated by curiosity or self interest. They are entirely capable of forming sincere friendships, enduring loyalties and deep emotional attachments. Many live openly among other species, regarding their neighbors and companions with genuine affection.",
+          "Their relationship with mundane cats is perhaps the most complicated of all. Both are children of the Goddess, yet the ancient curse established a distinction between them that has endured throughout countless generations. To the Vesari, encountering their mundane brethren can be an unsettling experience. Their familiar expressions and mannerisms suggest an intelligence that is no longer present, creating the uncomfortable impression of encountering a living ghost."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 42,
+        "heading": null,
+        "quote": null,
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_28.jpeg",
+            "w": 1680,
+            "h": 720,
+            "shape": "wide"
+          }
+        ],
+        "paragraphs": [
+          "Some Vesari prefer to avoid prolonged contact with mundane cats, while others take considerable interest in their welfare. Whatever their individual feelings, both peoples remain equally beloved by the Goddess and equally welcome within the Silent Dark.",
+          "Their relationship with larger felines is somewhat different. Lions, tigers and other such creatures possess an unmistakable resemblance to the children of the Goddess, yet they are not descended from her. Their familiar appearance, combined with their considerable physical differences, can produce a peculiar sense of discomfort among the Vesari.",
+          "The Greymalkin occupy a particularly distinguished position in Vesari society. Though they are a separate species possessing only a single tail, their intelligence and considerable magical aptitude have earned them the recognition of the Vesari as intellectual equals. Exchanges of knowledge between the two peoples are highly valued, particularly among their respective scholars and practitioners of magic.",
+          "Greymalkin may even be instructed in how to enter the Silent Dark. Their presence within the realm is that of welcomed visitors rather than children of the Goddess, and they do not possess the same privileges afforded to her descendants.",
+          "Relations with other intelligent feline peoples, including the Tabaxi, vary considerably. Their physical resemblance to the Vesari has produced numerous philosophical and theological discussions concerning the nature of feline existence. Among the more contentious subjects is whether such peoples might also be capable of entering the Silent Dark. Nekomancers generally maintain that the possibility exists, while Poets frequently dispute the premise altogether. Neither has established a definitive answer."
+        ],
+        "extraSection": null,
+        "coda": []
+      },
+      {
+        "page": 43,
+        "heading": null,
+        "quote": null,
+        "images": [
+          {
+            "src": "assets/canon/vesari_img_29.png",
+            "w": 1122,
+            "h": 1402,
+            "shape": "tall"
+          }
+        ],
+        "paragraphs": [
+          "Among religious institutions, the Church of Kalina enjoys a particularly cherished relationship with the Vesari. The ancient understanding between Kalina and their Goddess has established her holy places as sanctuaries for both Vesari and mundane cats. Members of her Church who are aware of the Vesari generally treat their presence with considerable reverence and discretion.",
+          "This relationship has also afforded the Vesari a measure of acceptance among the followers of certain other benevolent deities. Such acceptance should not be mistaken for a universal divine alliance. Nevertheless, kindness extended toward the children of Vesari is regarded favorably by both their mother and Kalina.",
+          "The relationship between the Vesari and the inhabitants of the Lower Planes is considerably less amicable. Demons and devils are known to regard the Vesari with considerable hostility, frequently attempting to destroy them upon discovery. Their ancient association with the Goddess and her pursuit of the terrible things beyond creation has done little to endear them to such beings.",
+          "The rakshasas are among their most hated enemies. Their cruelty toward the children of the Goddess has earned them a particularly dreadful reputation, and accounts of their persecution are preserved throughout Vesari oral tradition. The animosity between the two peoples extends far beyond ordinary mistrust.",
+          "Genies, including the djinn, frequently regard the Vesari with extraordinary suspicion. Their presence is often sufficient to warrant considerable caution, particularly in civilizations where cats are afforded religious significance or unusual protection. The Vesari, in turn, have learned to exercise considerable discretion in their dealings with such beings.",
+          "Despite these ancient relationships, individual Vesari remain capable of forming their own opinions. Their experiences, personal convictions and circumstances frequently influence their attitudes more profoundly than the assumptions of their kind.",
+          "The Vesari have learned throughout their long existence that appearances reveal remarkably little about the nature of an individual. It is a lesson they are particularly well qualified to appreciate.",
+          "After all, few peoples have benefited quite so enormously from being mistaken for something they are not."
+        ],
+        "extraSection": null,
+        "coda": []
+      }
+    ],
+    "statblock": {
+      "blockId": "1656136",
+      "sheetUrl": "https://www.worldanvil.com/sheet/1656136/view",
+      "source": "Unknown Shores",
+      "title": "Vesari",
+      "image": "assets/canon/vesari_statblock_art.jpeg",
+      "intro": [
+        {
+          "text": "At first, they're mistaken for ordinary cats.",
+          "italic": true
+        },
+        {
+          "text": "Small, soft-footed things in windows and rafters, in alleyways and high places where nothing else should comfortably rest. They watch without blinking. They linger longer than they should. And when they move, it is with a deliberateness that feels… considered."
+        },
+        {
+          "text": "Only later does the truth begin to settle in."
+        },
+        {
+          "text": "The vesari are not shaped in the image of cats. They are cats, in every outward sense: slight of frame, furred, and possessed of the quiet grace of a natural predator. Yet something in them resists easy understanding. They stand when it suits them. They speak when they choose. And when they do, it is with the calm certainty of something that has already decided what matters."
+        },
+        {
+          "text": "Each bears more than one tail, though not all display this openly. Among their own kind, these tails speak of lineage, temperament, and something older than memory. Among others, they are often hidden, tucked away like a truth best left unexamined."
+        },
+        {
+          "text": "People do not trust what they cannot place."
+        },
+        {
+          "text": "A cat that behaves like a person is unsettling enough. A cat that watches like it understands is worse. And a cat that speaks, rarely and with purpose, is something most would rather not think about at all."
+        }
+      ],
+      "traits": [
+        {
+          "label": "Ability Score Increase:",
+          "text": "Increase one ability score by 2, and increase a different score by 1."
+        },
+        {
+          "label": "Age:",
+          "text": "You mature quickly, reaching adulthood within 2 years. You typically live between 20 and 30 years."
+        },
+        {
+          "label": "Alignment:",
+          "text": "You tend toward neutral alignments, guided more by instinct and personal priorities than by rigid moral codes."
+        },
+        {
+          "label": "Size:",
+          "text": "Small"
+        },
+        {
+          "label": "Speed:",
+          "text": "Your walking speed is 30 feet, and you have a climbing speed of 20 feet."
+        },
+        {
+          "label": "Languages:",
+          "text": "You can speak, read, and write Common and one other language of your choice. Feline sounds and body language convey simple emotions and intentions to Vesari and mundane cats, but not complex or precise information."
+        }
+      ],
+      "features": [
+        {
+          "name": "Darkvision",
+          "text": "You can see in dim light within 60 feet of yourself as if it were bright light, and in darkness as if it were dim light. You discern colors in darkness only as shades of gray."
+        },
+        {
+          "name": "Adaptable Mobility",
+          "text": "You are a true feline and normally move on all fours. As a bonus action, you can rise onto your hind legs or return to all fours. This state lasts until you use this feature again. While on all fours, your walking speed and climbing speed each increase by 5 feet. While on all fours, you cannot wield weapons, take the Use an Object action, or perform the somatic components of spells. Your polydactyl forepaws allow limited grasping and manipulation; standing upright does not grant you humanoid hands."
+        },
+        {
+          "name": "Feline Reflexes",
+          "text": "Your instincts allow you to slip through danger with uncanny precision. When a creature you can see makes an opportunity attack against you, you can use your reaction to impose disadvantage on the attack roll. You can use this trait a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest."
+        },
+        {
+          "name": "Cat's Grace",
+          "text": "You land with effortless control. When you take falling damage, you can reduce the damage by an amount equal to five times your proficiency bonus. You do not fall prone when you land unless you choose to."
+        },
+        {
+          "name": "The Silent Dark",
+          "text": "As an action, you can enter the Silent Dark once every 24 hours. Objects you wear or carry accompany you. You cannot transport non-feline creatures with this ability. While within the Silent Dark, you do not age or require food or water. Completing a long rest there cures disease and poison, but does not remove curses. You may leave the Silent Dark at a location you have previously visited or have been taught to find. This travel is not limited by distance or planar boundaries and does not suffer teleportation mishaps. A magical ward that specifically prevents planar travel can prevent this passage. The ability is innate and is not otherwise negated by antimagic, counterspell, or dispel magic."
+        }
+      ],
+      "lineageHeading": "Lineage of Tails",
+      "lineageIntro": "Your number of tails is fixed at birth. It confers no social rank or prestige. Choose one of the following options when you create your character.",
+      "lineages": [
+        {
+          "name": "Two-Tailed (Court-Born)",
+          "text": "You gain proficiency in the Persuasion skill. If you already have this proficiency, you gain proficiency in another skill of your choice."
+        },
+        {
+          "name": "Three-Tailed (Intuitive)",
+          "text": "You gain proficiency in the Insight skill. When you make an Insight check, you can gain advantage on the roll. You can use this trait a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest."
+        },
+        {
+          "name": "Four-Tailed (Resilient)",
+          "text": "When you take damage, you can use your reaction to reduce the damage by an amount equal to twice your proficiency bonus. Once you use this trait, you cannot use it again until you finish a short or long rest."
+        },
+        {
+          "name": "Five-Tailed (Predator)",
+          "text": "Once per turn when you hit a creature with an attack, you can deal extra damage equal to your proficiency bonus. You can use this trait a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest."
+        },
+        {
+          "name": "Six-Tailed (Quickened)",
+          "text": "You gain a bonus to initiative rolls equal to your proficiency bonus."
+        },
+        {
+          "name": "Seven-Tailed (Perceptive)",
+          "text": "You gain proficiency in the Perception skill. You have advantage on Wisdom (Perception) checks that rely on hearing or smell."
+        },
+        {
+          "name": "Eight-Tailed (Elder-Blooded)",
+          "text": "While you are not wearing armor or using a shield, your Armor Class equals 12 + your Dexterity modifier."
+        }
+      ],
+      "description": "A house cat with three tails sits quietly atop a narrow ledge, watching the street below with steady, unblinking focus. When approached, it rises onto its hind legs just long enough to adjust a small metal charm at its neck before slipping out of sight."
+    }
+  },
+  "goddessVesari": {
+    "title": "The Goddess Vesari",
+    "subtitle": "Mother Of Cats",
+    "canonicalUrl": "https://www.worldanvil.com/w/unknownshoresrpg/a/the-goddess-vesari-person",
+    "breadcrumb": [
+      "Unknown Shores",
+      "Religion & Divinity",
+      "Gods & Pantheons",
+      "Deities & Divine Beings",
+      "The Goddess Vesari"
+    ],
+    "coverImage": "assets/canon/goddess_cover.jpeg",
+    "coverDepth": "assets/depth/goddess_cover_depth.png",
+    "portraitImage": "assets/canon/goddess_p1.png",
+    "portraitDepth": "assets/depth/goddess_p1_depth.png",
+    "sigil": "assets/canon/goddess_sigil.png",
+    "sidebarFacts": [
+      {
+        "label": "Divine Classification",
+        "value": "Elder Deity"
+      },
+      {
+        "label": "Alignment",
+        "value": "Neutral"
+      },
+      {
+        "label": "Current Location",
+        "value": "The Silent Dark"
+      },
+      {
+        "label": "Species",
+        "value": "Vesari"
+      },
+      {
+        "label": "Realm",
+        "value": "The Silent Dark"
+      },
+      {
+        "label": "Church/Cult",
+        "value": "Cult of Vesari"
+      },
+      {
+        "label": "Age",
+        "value": "Immortal"
+      },
+      {
+        "label": "Pronouns",
+        "value": "She/Her"
+      },
+      {
+        "label": "Sex",
+        "value": "Female"
+      },
+      {
+        "label": "Gender",
+        "value": "Woman"
+      },
+      {
+        "label": "Presentation",
+        "value": "Feminine"
+      },
+      {
+        "label": "Ruled Locations",
+        "value": "The Silent Dark"
+      }
+    ],
+    "related": [
+      {
+        "title": "The Silent Dark",
+        "subtitle": "Stillness Between Worlds",
+        "type": "Geographic Location",
+        "href": "silent-dark.html",
+        "canonicalUrl": "https://www.worldanvil.com/w/unknownshoresrpg/a/the-silent-dark-location"
+      },
+      {
+        "title": "Vesari",
+        "subtitle": "Children Of The Goddess",
+        "type": "Species",
+        "href": "the-vesari.html",
+        "canonicalUrl": "https://www.worldanvil.com/w/unknownshoresrpg/a/vesari-species"
+      }
+    ],
+    "pages": [
+      {
+        "page": 1,
+        "heading": "The Mother of Cats",
+        "quote": {
+          "text": "\"I would sooner entertain a devil at my table. At least the devil would have the courtesy to tell me what it wanted.\"",
+          "author": "Lord Casimir, The Quiet Court, Act IV, Scene II"
+        },
+        "paragraphs": [
+          "There are gods whose names have been carried across creation by missionaries, conquerors and prophets. There are others whose likenesses adorn the greatest monuments ever raised by mortal hands. Yet there is an Elder Deity whose children have walked among the inhabitants of countless worlds since antiquity, and remarkably few of those inhabitants have ever heard her name.",
+          "They have, however, known cats.",
+          "Vesari is among the oldest divine beings in existence. Born of the raw potentiality of creation itself, she belongs to no particular world or pantheon. She has always taken the form of a feline, traditionally described as having a coat of sandy gold, a white chest and nine magnificent tails. Her children came into existence through her maternal nature, fashioned in her image and brought into a creation filled with things waiting to be discovered.",
+          "Among the ancient powers of the multiverse, opinions of Vesari are remarkably varied. Some have found her delightful company. Others regard her as aloof, intrusive or altogether intolerable. There are those who have sought her companionship and those who have sought her destruction. Some have never encountered her at all, quite possibly because she has taken considerable care to ensure that they never do.",
+          "In this respect, the gods themselves seem to have little more understanding of cats than mortals.",
+          "Vesari has always been drawn to the quiet places of existence. The forgotten corners, the darkness between things and those peculiar little spaces that even the most attentive beings tend to overlook. It was within such places, during the earliest ages of creation, that she discovered something altogether unpleasant.",
+          "There were things moving in the darkness.",
+          "They were ancient, terrible beings whose presence threatened the very structure of creation. They came from beyond its ordered boundaries, encroaching upon the places Vesari had come to regard as her own. She brought her discoveries before other Elder Gods, but few afforded her warnings the attention they deserved. Whether they doubted her discoveries or simply underestimated the creature bringing them remains a matter of considerable speculation among her children.",
+          "Eventually, Vesari went hunting.",
+          "She pursued these beings into the darkness from which they emerged, into places where the familiar laws of existence could no longer be relied upon. There she watched them, learned their habits and discovered their secrets. She came to understand things that even the other Elder Gods had little desire to comprehend. Much of the terrible knowledge that would one day form the foundation of Nekomancy was acquired during these ancient pursuits."
+        ],
+        "art": {
+          "src": "assets/canon/goddess_p1.png",
+          "depth": "assets/depth/goddess_p1_depth.png",
+          "portrait": true
+        }
+      },
+      {
+        "page": 2,
+        "heading": null,
+        "quote": null,
+        "paragraphs": [
+          "Her hunt eventually culminated in a confrontation with an Elder Eldritch Horror. The creature was destroyed utterly, but in its final moments it laid a curse upon Vesari and her children.",
+          "The curse was indiscriminate.",
+          "Some of her children retained their intelligence, their voices and their understanding of creation. Their tails, however, were divided, forever distinguishing them from their kin. Others retained their familiar appearance but lost the faculties they had once possessed. They became the creatures now known throughout innumerable worlds as ordinary house cats.",
+          "The Goddess herself was left unchanged in appearance. Her punishment was altogether different. Despite the immensity of her divine power and the extraordinary knowledge she had acquired, she could not restore what had been taken from her single tailed children.",
+          "From a fragment of the primordial darkness torn from her vanquished adversary, Vesari fashioned a sanctuary. It was a place where her children, regardless of the world upon which they found themselves, could retreat from danger and find warmth, comfort and protection. Neither hunger nor thirst would trouble them there. Their wounds would mend, their bodies would find rest and the passage of age would cease for as long as they remained within her embrace.",
+          "This became the Silent Dark.",
+          "The curse had divided her children, but the sanctuary she created made no such distinction. Both the Vesari and their mundane kin would forever be welcome there.",
+          "Having learned of the dangers that lurked beyond the boundaries of creation, the Goddess dispersed her children throughout the planes. They were to observe, to listen and to discover those things that others failed to notice. They were not soldiers bound to her service, nor were they expected to surrender their individual lives to some great divine undertaking. They were her children, possessed of their own interests, ambitions and desires. They would carry her knowledge into creation and make of their lives what they wished."
+        ],
+        "art": {
+          "src": "assets/canon/goddess_cover.jpeg",
+          "depth": "assets/depth/goddess_cover_depth.png"
+        }
+      },
+      {
+        "page": 3,
+        "heading": null,
+        "quote": null,
+        "paragraphs": [
+          "Across countless generations, they have done precisely that.",
+          "The reputation of her children varies enormously from one world to another. In some places they are respected scholars, companions and keepers of ancient knowledge. Elsewhere their presence inspires suspicion or outright hostility. There are planes upon which the discovery of a Vesari is sufficient cause for its destruction. Demons and devils despise them. Genies regard them with extreme caution, while the hatred harbored by the rakshasas has produced some of the most terrible accounts preserved in Vesari oral tradition.",
+          "To such beings, the children of the Goddess represent an unsettling possibility. No matter how secure a chamber might be, no matter how carefully guarded its secrets, there may always be a cat listening somewhere in the darkness.",
+          "In ancient times, the Goddess herself is said to have intervened on behalf of her persecuted children. The accounts of these events describe devastation of such magnitude that the mortal mind could scarcely endure witnessing it. Legions of the dead, terrible fires, nightmares and manifestations of the darkest magic accompanied her wrath. Her familiar feline form became immense, her nine tails sweeping behind a creature whose appearance bore little resemblance to the comforting statues found within her temples.",
+          "Those who mistake her affection for gentleness would do well to remember what she once destroyed in the darkness beyond creation.",
+          "Yet it is not wrath alone that characterizes the Goddess.",
+          "The Poets preserve a particularly curious account of her visit to the Shining Keep of Everdawn, the divine realm inhabited by Kalina, Derenthen, Xal'Kanan and other gods of goodness. Even within that radiant realm, Vesari found some slender portion of darkness through which she emerged, much to the astonishment of its inhabitants.",
+          "She met privately with Kalina.",
+          "When their meeting concluded, the mysterious feline had vanished and Kalina emerged smiling. When the other gods asked what their peculiar visitor had told her, Kalina offered only a simple reply.",
+          "\"It's a secret.\"",
+          "From that time onward, the children of Vesari have been afforded sanctuary within the holy places of Kalina. The Church of Kalina remains among the few religious institutions outside the feline diaspora that possesses an understanding of the Vesari and their Goddess. Their friendship is maintained with considerable discretion, not from shame or disrespect, but for the protection of those who might otherwise find themselves persecuted."
+        ],
+        "art": null
+      },
+      {
+        "page": 4,
+        "heading": null,
+        "quote": null,
+        "paragraphs": [
+          "Where the Goddess herself now dwells is a question that has occupied the Poets and Nekomancers for countless generations. Some maintain that she continues her ancient hunt, stalking the darkness between worlds and gathering knowledge that might one day allow her to undo the curse. Others insist that she never truly departed the Silent Dark and that somewhere within its seemingly endless warmth and shadows, the Goddess remains among her children.",
+          "There are those who claim to have encountered her in dreams. Such accounts are inevitably followed by considerable debate concerning their authenticity and meaning. The Poets contemplate the possibilities of these encounters, while the Nekomancers seek something more substantial upon which to establish the truth.",
+          "Whatever the nature of her absence, her children have not been abandoned. Their prayers are still heard, divine magic is still granted and the Silent Dark remains open to them.",
+          "The Goddess continues to receive their offerings.",
+          "Among the Vesari, secrets are particularly sacred. They are gathered through observation, investigation and the same irrepressible curiosity that first carried their mother into the primordial darkness. These discoveries are offered to her through prayer, song, dance and ceremony, or privately within the Silent Dark itself. Their value is for the Goddess alone to determine.",
+          "Even her mundane children participate in this ancient practice. Though incapable of conveying the complexities of their discoveries in the manner of their kin, they continue to watch, listen and learn. The Goddess receives their offerings with no less affection.",
+          "What she intends to do with all these secrets remains one of the great mysteries of Vesari theology.",
+          "Perhaps somewhere, in some distant and forgotten corner of creation, there lies a secret that even the Goddess has yet to discover."
+        ],
+        "art": {
+          "src": "assets/canon/goddess_p4.jpeg",
+          "depth": "assets/depth/goddess_p4_depth.png"
+        }
+      },
+      {
+        "page": 5,
+        "heading": "Divine Domains",
+        "quote": {
+          "text": "\"I have found that the difficulty in discussing feline theology lies in our insistence upon asking questions that the cats themselves consider utterly ridiculous.\"",
+          "author": "Brother Matthias Renn, Observations on Foreign Religious Customs"
+        },
+        "paragraphs": [
+          "The children of Vesari do not assign conventional divine domains to their Goddess. Such distinctions are largely the concern of other mortal peoples, whose pantheons divide the responsibilities of creation among numerous gods. To her children, Vesari is simply the Goddess and the Mother of Cats.",
+          "She is an Elder Deity of neutral alignment whose existence predates the civilizations and religious institutions of the worlds upon which her children dwell. Curiosity, discovery, secrecy and the limitless potential of creation are fundamental aspects of her nature, but her children do not regard these as limitations upon her divine influence.",
+          "They petition her for protection, guidance, healing, prosperity, companionship and the countless other things for which mortals appeal to their gods. Their devotion is directed toward the Goddess herself rather than toward any particular aspect of her divinity."
+        ],
+        "art": {
+          "src": "assets/canon/goddess_p5.jpeg",
+          "depth": "assets/depth/goddess_p5_depth.png"
+        }
+      },
+      {
+        "page": 6,
+        "heading": "Holy Books & Codes",
+        "quote": {
+          "text": "\"Books are wonderful things, my dear apprentice, but they cannot change the emphasis of a sentence according to the wisdom of their audience. That requires a storyteller.\"",
+          "author": "Poet Laureate Meraset, Lessons to an Apprentice"
+        },
+        "paragraphs": [
+          "The religious traditions of the Vesari are preserved principally through oral recitation. Their dispersed existence has often made the establishment of permanent libraries and repositories impractical, particularly upon worlds where their kind face persecution.",
+          "The Poets serve as the principal custodians and interpreters of these traditions. Through song, storytelling, theological discourse and philosophical examination, they preserve the history of their people and contemplate the meaning of the Goddess's actions. Their teachings are not regarded as immutable accounts of absolute truth. Interpretation, speculation and disagreement are fundamental to their tradition.",
+          "The Nekomancers approach the past from a considerably different perspective. Their communion with the dead allows them to consult those who witnessed events that the Poets have preserved through recitation. Their interest lies in establishing what actually occurred, frequently bringing them into conflict with the interpretations offered by the Poets.",
+          "Written works do exist, particularly among the Nekomancers, whose magical studies often require the preservation of intricate knowledge. Large scrolls are favored by many practitioners, allowing substantial bodies of magical knowledge to be carried between worlds and passed from master to apprentice.",
+          "The remains of particularly revered Poets and Nekomancers may also be preserved as sacred relics. Such remains are treated with considerable reverence, and some are maintained within reliquaries.",
+          "Despite their differences, both traditions remain devoted to the same Goddess."
+        ],
+        "art": null
+      },
+      {
+        "page": 7,
+        "heading": "Divine Symbols & Sigils",
+        "quote": {
+          "text": "\"The little figure above the doorway was scarcely larger than my thumb. I had passed beneath it every morning for eleven years without ever considering what it might mean.\"",
+          "author": "Edmund Vellacourt, from his private journals"
+        },
+        "paragraphs": [
+          "The most recognizable symbol of Vesari is the image of a seated feline surrounded by its numerous tails. Its precise artistic interpretation varies considerably throughout the diaspora, from simple painted silhouettes to elaborate sculptures and religious ornamentation.",
+          "Such symbols frequently serve a purpose beyond religious devotion. Discreetly placed upon buildings, walls and other surfaces, they may identify places where a member of the diaspora can find sanctuary, companionship or assistance. To those unfamiliar with their significance, these markings may appear to be little more than decorative representations of cats.",
+          "Within established temples and shrines, statues of the Goddess occupy places of considerable reverence. She is traditionally represented with nine tails, distinguishing her from her mortal children, whose number of tails ranges from two to eight."
+        ],
+        "art": {
+          "src": "assets/canon/goddess_sigil.png",
+          "depth": null,
+          "isSigil": true
+        }
+      },
+      {
+        "page": 8,
+        "heading": "Tenets of Faith",
+        "quote": {
+          "text": "\"There are few things more contemptible than a cat who purchases his own safety with the suffering of his kin.\"",
+          "author": "Nekomancer Sage Kesharu, from his collected correspondence"
+        },
+        "paragraphs": [
+          "Devotion to the Goddess does not require the surrender of individuality. Vesari recognizes the independent and frequently fickle nature of her children and permits them to pursue their own interests, ambitions and spiritual inclinations. Even those who choose to serve other gods are not deprived of her affection.",
+          "Nevertheless, there are boundaries recognized throughout the diaspora.",
+          "Foremost among these is the obligation not to betray one's own kind. Personal disagreements, rivalries and philosophical disputes are tolerated, but exposing a sanctuary, bringing deliberate harm upon the wider community or betraying its members to hostile powers constitutes a grave offense.",
+          "Disagreement concerning the Goddess's intentions, the history of her children and the interpretation of her teachings is commonplace. Heresy arises when such speculation becomes sympathy for the very powers that sought the destruction of creation and inflicted suffering upon her children.",
+          "Punishment for these offenses varies according to local circumstances and the severity of the transgression. Among established communities, it may range from banishment to execution.",
+          "The sanctity of places dedicated to the Goddess is likewise respected. Even those engaged in bitter personal disputes are expected to conduct themselves appropriately within her temples and shrines.",
+          "The gathering of secrets occupies a distinctive place within Vesari religious life. Curiosity is inherent to their nature, but offering what they discover to the Goddess transforms that instinct into an expression of devotion. Such offerings need not be revealed to other worshippers, nor must they pass through the authority of a Poet.",
+          "A secret may be offered in prayer, within a dream or through an act of will in the Silent Dark. Its significance is a matter between the Goddess and her child."
+        ],
+        "art": null
+      },
+      {
+        "page": 9,
+        "heading": "Holidays",
+        "quote": {
+          "text": "\"Mother, remember those who cannot remember. Hear those who cannot speak. Receive those who cannot call your name.\"",
+          "author": "Meryshet, Song of the Silent Children"
+        },
+        "paragraphs": [
+          "Among the few religious observances shared broadly throughout the diaspora is the solemn commemoration of the Goddess's ancient confrontation with the Elder Horror and the curse that followed its destruction.",
+          "It is not an occasion of triumph.",
+          "Where circumstances permit, Vesari gather within temples and shrines to remember the events that forever divided their kind. The air becomes thick with fragrant incense, and mournful songs, rhythmic chanting and elaborate ritual movements accompany the recitations of the Poets.",
+          "Offerings of food, drink, flowers, incense and devotional fetishes are placed before statues of the Goddess. Worshippers bow, sing and move in devotion to their mother, remembering both her terrible victory and those children who were deprived of their former understanding.",
+          "Beyond this solemn remembrance, religious celebrations vary greatly across the diaspora. Vesari may participate in the customs of the peoples among whom they dwell or develop observances peculiar to their own communities.",
+          "The Goddess has never required that all her children celebrate in precisely the same manner."
+        ],
+        "art": null
+      },
+      {
+        "page": 10,
+        "heading": "Divine Goals & Aspirations",
+        "quote": {
+          "text": "\"I have questioned the bones of those who witnessed her departure. I have listened to the dreams of those who insist she has returned. I remain dissatisfied with both accounts.\"",
+          "author": "Master Osso, Nekomancer Sage of Ryoki Forest"
+        },
+        "paragraphs": [
+          "The ultimate intentions of Vesari remain unknown.",
+          "The Poets frequently speculate upon her continued pursuit of the beings that dwell beyond the ordered boundaries of creation. Many believe that she remains engaged in the gathering of ancient secrets and in the search for a means of undoing the curse that deprived her single tailed children of their former faculties.",
+          "Others question whether these endeavors constitute some greater purpose at all. The Goddess has always been curious, territorial and drawn toward the unexplored places of existence. Her pursuits may be no more comprehensible to her children than the behavior of cats is to the other peoples of creation.",
+          "What remains beyond dispute is her affection for her children. The Silent Dark endures, her blessings continue to be granted and even the smallest of her mundane offspring remains welcome within her embrace.",
+          "As for the innumerable secrets gathered in her name, their ultimate purpose belongs to the Goddess alone."
+        ],
+        "art": {
+          "src": "assets/canon/goddess_p10.png",
+          "depth": "assets/depth/goddess_p10_depth.png"
+        }
+      }
+    ]
+  }
+}

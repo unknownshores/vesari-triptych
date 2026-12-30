@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Goddess Vesari — Mother Of Cats | Unknown Shores</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cardo:wght@400;700&family=Cinzel:wght@600;700&family=Cinzel+Decorative:wght@400;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IM+Fell+English+SC&family=Lora:wght@400;600&family=Marcellus&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared/us-common.css">
+<link rel="stylesheet" href="shared/us-chrome.css">
+<style>
+:root {
+  --gv-velvet: #160912;
+  --gv-crimson: #591627;
+  --gv-wisteria: #9c72d4;
+  --gv-amber: #d9a76f;
+  --gv-gold: #f5cf9a;
+  --gv-ivory: #f5efe4;
+}
+
+body {
+  background: #0d050a;
+  color: var(--gv-ivory);
+}
+
+/* Theatrical 3D Sanctuary Hero (inspired by Campaigns Showcase 3D Poster Rig + John Dee's Candlelight) */
+.gv-hero {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: clamp(26px, 4vw, 52px) clamp(16px, 3vw, 40px) clamp(24px, 3.2vw, 42px);
+  display: grid;
+  grid-template-columns: minmax(260px, 380px) minmax(0, 1fr);
+  gap: clamp(28px, 4.5vw, 60px);
+  align-items: center;
+}
+
+.gv-rig-viewport {
+  perspective: 1350px;
+  display: flex;
+  justify-content: center;
+}
+.gv-rig {
+  --rx: 2deg;
+  --ry: -5deg;
+  position: relative;
+  width: min(365px, 100%);
+  transform-style: preserve-3d;
+  transform: rotateX(var(--rx)) rotateY(var(--ry));
+  transition: transform 0.35s var(--us-ease);
+}
+.gv-rig.is-tracking { transition: transform 0.08s linear; }
+
+.gv-rig-halo {
+  position: absolute;
+  inset: 14px -10px -18px;
+  transform: translateZ(-28px);
+  background: radial-gradient(ellipse at 50% 45%, rgba(217, 140, 76, 0.36), rgba(124, 52, 138, 0.24) 55%, transparent 78%);
+  filter: blur(26px);
+  pointer-events: none;
+}
+
+.gv-rig .us-art-frame {
+  transform: translateZ(18px);
+  border-color: rgba(245, 207, 154, 0.56);
+  background: linear-gradient(155deg, rgba(64, 20, 32, 0.92), rgba(14, 6, 12, 0.96));
+  box-shadow: 0 32px 76px rgba(0, 0, 0, 0.92), 0 0 44px rgba(217, 140, 76, 0.24);
+}
+
+.gv-hero-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.gv-title-row {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.gv-sigil-badge {
+  width: clamp(54px, 6vw, 76px);
+  height: clamp(54px, 6vw, 76px);
+  object-fit: contain;
+  flex-shrink: 0;
+  filter: invert(1) sepia(0.85) saturate(2.2) hue-rotate(355deg) drop-shadow(0 0 16px rgba(245, 207, 154, 0.55));
+  transition: transform 0.6s var(--us-ease), filter 0.4s ease;
+}
+.gv-sigil-badge:hover {
+  transform: rotate(12deg) scale(1.06);
+  filter: invert(1) sepia(0.9) saturate(2.8) hue-rotate(355deg) drop-shadow(0 0 26px rgba(245, 207, 154, 0.85));
+}
+
+.gv-title {
+  margin: 0;
+  font-family: var(--us-display);
+  font-size: clamp(2.1rem, 4.2vw, 3.65rem);
+  font-weight: 700;
+  line-height: 1.06;
+  color: var(--gv-gold);
+  text-shadow: 0 4px 28px rgba(0, 0, 0, 0.92), 0 0 38px rgba(217, 140, 76, 0.28);
+}
+
+.gv-subtitle {
+  margin: 0;
+  font-family: var(--us-heading);
+  font-size: clamp(1.12rem, 1.8vw, 1.5rem);
+  letter-spacing: 0.08em;
+  color: #e6cbb0;
+}
+
+.gv-hero-quote {
+  margin: 4px 0 0;
+  padding: 16px 22px;
+  border-left: 3px solid var(--gv-amber);
+  background: linear-gradient(90deg, rgba(89, 22, 39, 0.45), rgba(22, 9, 18, 0.55));
+  backdrop-filter: blur(8px);
+  font-size: clamp(1.14rem, 1.45vw, 1.32rem);
+  font-style: italic;
+  line-height: 1.48;
+  color: #faefe0;
+}
+.gv-hero-quote p { margin: 0; }
+.gv-hero-quote footer {
+  margin-top: 8px;
+  font-style: normal;
+  font-family: var(--us-heading);
+  font-size: 0.88rem;
+  color: var(--gv-amber);
+}
+
+/* Divine Dossier Grid */
+.gv-dossier {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px 14px;
+  padding: 14px 18px;
+  border: 1px solid rgba(217, 167, 111, 0.30);
+  background: rgba(18, 7, 15, 0.78);
+  backdrop-filter: blur(10px);
+}
+.gv-fact {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.gv-fact-label {
+  font-family: var(--us-ui);
+  font-size: 0.64rem;
+  font-weight: 600;
+  color: rgba(217, 167, 111, 0.78);
+}
+.gv-fact-val {
+  font-family: var(--us-heading);
+  font-size: 0.92rem;
+  color: var(--gv-ivory);
+}
+
+/* Sanctuary Reader Stage */
+.gv-stage {
+  max-width: 1240px;
+  margin: 10px auto 0;
+  padding: 0 clamp(16px, 3vw, 40px);
+}
+
+/* Chapter Tab Bar (ONLY Brian's exact 7 World Anvil headings) */
+.gv-chapters-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+.gv-ch-btn {
+  padding: 10px 16px;
+  border: 1px solid rgba(217, 167, 111, 0.28);
+  background: rgba(20, 8, 16, 0.80);
+  color: rgba(245, 239, 228, 0.78);
+  font-family: var(--us-heading);
+  font-size: 0.92rem;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+.gv-ch-btn:hover {
+  border-color: rgba(245, 207, 154, 0.65);
+  color: #fff;
+}
+.gv-ch-btn.is-active {
+  border-color: var(--gv-gold);
+  background: linear-gradient(180deg, rgba(104, 28, 48, 0.78), rgba(44, 14, 30, 0.88));
+  color: var(--gv-gold);
+  box-shadow: 0 0 22px rgba(217, 140, 76, 0.22);
+}
+
+/* Sanctuary Folio Card */
+.gv-sanctuary {
+  border: 1px solid rgba(217, 167, 111, 0.34);
+  background: linear-gradient(170deg, rgba(25, 10, 19, 0.92), rgba(13, 6, 12, 0.96));
+  box-shadow: 0 32px 88px rgba(0, 0, 0, 0.86);
+  padding: clamp(24px, 4vw, 54px);
+  backdrop-filter: blur(12px);
+}
+
+.gv-page-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px 20px;
+  padding-bottom: 16px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid rgba(217, 167, 111, 0.24);
+}
+.gv-page-title {
+  margin: 0;
+  font-family: var(--us-display);
+  font-size: clamp(1.65rem, 3vw, 2.55rem);
+  font-weight: 700;
+  color: var(--gv-gold);
+}
+.gv-page-num {
+  font-family: var(--us-ui);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: rgba(217, 167, 111, 0.78);
+}
+
+.gv-plate-wrap {
+  margin: 0 auto 30px;
+  max-width: 920px;
+}
+
+/* Glowing Interactive Sanctuary Sigil Showcase (Page 7: Divine Symbols & Sigils) */
+.gv-sigil-stage {
+  display: flex;
+  justify-content: center;
+  padding: 28px 16px;
+  margin: 0 0 28px;
+  border: 1px solid rgba(217, 167, 111, 0.26);
+  background: radial-gradient(circle at 50% 50%, rgba(128, 72, 178, 0.22), rgba(14, 6, 12, 0.85) 68%);
+}
+.gv-sigil-img {
+  width: min(320px, 72vw);
+  height: auto;
+  cursor: pointer;
+  filter: invert(1) sepia(0.85) saturate(2.3) hue-rotate(355deg) drop-shadow(0 0 22px rgba(245, 207, 154, 0.52));
+  transition: transform 0.7s var(--us-ease), filter 0.45s ease;
+}
+.gv-sigil-img.is-lit,
+.gv-sigil-img:hover {
+  transform: scale(1.05);
+  filter: invert(1) sepia(0.95) saturate(3.1) hue-rotate(355deg) drop-shadow(0 0 42px rgba(255, 214, 145, 0.92));
+}
+
+.gv-prose {
+  max-width: 65ch;
+  margin: 0 auto;
+  font-size: clamp(1.14rem, 1.32vw, 1.28rem);
+  line-height: 1.78;
+  color: #f1e9dc;
+}
+.gv-prose p { margin: 0 0 1.05em; }
+.gv-hero > * { min-width: 0; }
+.gv-prose p.has-dropcap::first-letter {
+  font-family: var(--us-display);
+  float: left;
+  font-size: 3.1em;
+  line-height: 0.82;
+  padding: 5px 10px 0 0;
+  color: var(--gv-gold);
+}
+
+.gv-offering {
+  max-width: 65ch;
+  margin: 34px auto 4px;
+  padding: 20px 24px;
+  border: 1px solid rgba(217, 167, 111, 0.34);
+  background: radial-gradient(ellipse at 50% 0%, rgba(114, 34, 58, 0.38), rgba(14, 6, 12, 0.86));
+}
+.gv-offering-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.gv-offering-input {
+  flex: 1 1 250px;
+  padding: 10px 14px;
+  border: 1px solid rgba(217, 167, 111, 0.38);
+  background: rgba(8, 3, 7, 0.88);
+  color: var(--gv-ivory);
+  font-family: var(--us-body);
+  font-size: 1.06rem;
+}
+.gv-offering-input:focus { outline: none; border-color: var(--gv-gold); }
+.gv-offering-note {
+  margin: 10px 0 0;
+  font-style: italic;
+  color: var(--gv-gold);
+  min-height: 1.4em;
+}
+
+.gv-pager {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 38px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(217, 167, 111, 0.24);
+}
+.gv-page-dots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.gv-dot {
+  min-width: 32px;
+  height: 32px;
+  border: 1px solid rgba(217, 167, 111, 0.32);
+  background: rgba(20, 8, 16, 0.72);
+  color: rgba(245, 239, 228, 0.78);
+  font-family: var(--us-ui);
+  font-size: 0.74rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.gv-dot.is-active {
+  border-color: var(--gv-gold);
+  background: rgba(124, 34, 56, 0.86);
+  color: var(--gv-gold);
+}
+
+@media (max-width: 920px) {
+  .gv-hero { grid-template-columns: 1fr; }
+  .gv-dossier { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+</style>
+</head>
+<body>
+<canvas id="bg-webgl" class="us-bg-webgl" aria-hidden="true"></canvas>
+<canvas id="bg-fx" class="us-bg-fx" aria-hidden="true"></canvas>
+
+<div class="us-shell">
+  <header class="us-topbar">
+    <a class="us-brand" href="index.html" title="Return to Vesari Triptych">
+      <img class="us-brand-logo" src="assets/canon/us_logo.webp" alt="Unknown Shores">
+      <span class="us-brand-crumb" id="gv-crumb"></span>
+    </a>
+    <div class="us-topbar-controls">
+      <a class="us-ctrl-btn" href="silent-dark.html">The Silent Dark</a>
+      <a class="us-ctrl-btn" href="the-vesari.html">Vesari</a>
+      <button type="button" class="us-ctrl-btn" id="btn-pause" aria-pressed="false">Pause candles</button>
+    </div>
+  </header>
+
+  <section class="gv-hero" aria-label="The Goddess Vesari">
+    <div class="gv-rig-viewport">
+      <div class="gv-rig" id="gv-rig">
+        <div class="gv-rig-halo" aria-hidden="true"></div>
+        <div class="us-art-frame">
+          <div id="gv-hero-stage"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gv-hero-copy">
+      <div class="gv-title-row">
+        <img class="gv-sigil-badge" id="gv-sigil-badge" src="assets/canon/goddess_sigil.png" alt="Sigil of Vesari">
+        <div>
+          <h1 class="gv-title" id="gv-title"></h1>
+          <p class="gv-subtitle" id="gv-subtitle"></p>
+        </div>
+      </div>
+      <blockquote class="gv-hero-quote">
+        <p id="gv-hq-text"></p>
+        <footer id="gv-hq-author"></footer>
+      </blockquote>
+      <div class="gv-dossier" id="gv-dossier"></div>
+    </div>
+  </section>
+
+  <main class="gv-stage">
+    <nav class="gv-chapters-nav" id="gv-chapters-nav" aria-label="Contents"></nav>
+    <article class="gv-sanctuary" id="gv-sanctuary" aria-live="polite"></article>
+  </main>
+
+  <footer class="us-footer">
+    <span>Unknown Shores — <a id="gv-canon-link" target="_blank" rel="noopener noreferrer">World Anvil Canonical Article</a></span>
+    <div class="us-footer-links" id="gv-related-links"></div>
+  </footer>
+</div>
+
+<div class="us-lightbox" id="us-lightbox" role="dialog" aria-modal="true" aria-label="Artwork viewer">
+  <button type="button" class="us-lightbox-close" id="us-lightbox-close">Close</button>
+  <img class="us-lightbox-img" id="us-lightbox-img" alt="">
+</div>
+
+<script src="data/canon-exact.js"></script>
+<script src="shared/depth-stage.js"></script>
+<script src="shared/webgl-atmosphere.js"></script>
+<script src="shared/us-chrome.js"></script>
+<script>
+(function () {
+  "use strict";
+  const data = window.VESARI_CANON.goddessVesari;
+  let currentIdx = 0;
+  let mountedStages = [];
+
+  // Real procedural WebGL altar flames (John Dee's Candlelight) + incense smoke
+  const atmo = window.UnknownShoresAtmosphere.create({
+    mode: "candle-sanctuary",
+    bgCanvas: document.getElementById("bg-webgl"),
+    fxCanvas: document.getElementById("bg-fx"),
+  });
+
+  // 3D Perspective Theatrical Rig tilt on the Goddess portrait
+  const rig = document.getElementById("gv-rig");
+  rig.addEventListener("pointermove", (e) => {
+    if (atmo.isPaused()) return;
+    const r = rig.getBoundingClientRect();
+    const nx = (e.clientX - r.left) / r.width - 0.5;
+    const ny = (e.clientY - r.top) / r.height - 0.5;
+    rig.classList.add("is-tracking");
+    rig.style.setProperty("--ry", `${(nx * 13).toFixed(2)}deg`);
+    rig.style.setProperty("--rx", `${(-ny * 10).toFixed(2)}deg`);
+  });
+  rig.addEventListener("pointerleave", () => {
+    rig.classList.remove("is-tracking");
+    rig.style.setProperty("--ry", "-5deg");
+    rig.style.setProperty("--rx", "2deg");
+  });
+
+  // Lightbox
+  const lb = document.getElementById("us-lightbox");
+  const lbImg = document.getElementById("us-lightbox-img");
+  function openLightbox(src, alt) {
+    lbImg.src = src;
+    lbImg.alt = alt || "";
+    lb.classList.add("is-open");
+  }
+  document.getElementById("us-lightbox-close").onclick = () => lb.classList.remove("is-open");
+  lb.addEventListener("click", (e) => { if (e.target === lb) lb.classList.remove("is-open"); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") lb.classList.remove("is-open");
+    if (e.key === "ArrowRight" && document.activeElement.tagName !== "INPUT") goTo(currentIdx + 1, false);
+    if (e.key === "ArrowLeft" && document.activeElement.tagName !== "INPUT") goTo(currentIdx - 1, false);
+  });
+
+  // Masthead & Divine Dossier (100% verbatim)
+  document.getElementById("gv-crumb").textContent = data.breadcrumb.join(" / ");
+  document.getElementById("gv-title").textContent = data.title;
+  document.getElementById("gv-subtitle").textContent = data.subtitle;
+  document.getElementById("gv-hq-text").textContent = data.pages[0].quote.text;
+  document.getElementById("gv-hq-author").textContent = `— ${data.pages[0].quote.author}`;
+  document.getElementById("gv-canon-link").href = data.canonicalUrl;
+
+  const dossier = document.getElementById("gv-dossier");
+  data.sidebarFacts.slice(0, 8).forEach((f) => {
+    const d = document.createElement("div");
+    d.className = "gv-fact";
+    d.innerHTML = `<span class="gv-fact-label"></span><span class="gv-fact-val"></span>`;
+    d.querySelector(".gv-fact-label").textContent = f.label;
+    d.querySelector(".gv-fact-val").textContent = f.value;
+    dossier.appendChild(d);
+  });
+
+  // Mount real nine-tailed sandy-gold portrait in 2.5D depth-parallax stage
+  window.UnknownShoresDepthStage.mount(document.getElementById("gv-hero-stage"), {
+    src: data.portraitImage,
+    depth: data.portraitDepth,
+    mood: "candle",
+    strength: 0.024,
+    alt: "The Goddess Vesari",
+    onInspect: openLightbox,
+  });
+
+  const relWrap = document.getElementById("gv-related-links");
+  data.related.forEach((r) => {
+    const a = document.createElement("a");
+    a.href = r.href;
+    a.textContent = `${r.title} — ${r.subtitle}`;
+    relWrap.appendChild(a);
+  });
+
+  const btnPause = document.getElementById("btn-pause");
+  btnPause.onclick = () => {
+    const next = !atmo.isPaused();
+    atmo.setPaused(next);
+    btnPause.setAttribute("aria-pressed", String(next));
+    btnPause.textContent = next ? "Resume candles" : "Pause candles";
+  };
+
+  // Build Exact 7-Chapter Navigation (ONLY Brian's exact headings)
+  const chapterNav = document.getElementById("gv-chapters-nav");
+  const chapterButtons = [];
+  data.pages.forEach((pg, idx) => {
+    if (!pg.heading) return;
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "gv-ch-btn";
+    b.textContent = pg.heading;
+    b.onclick = () => goTo(idx, true);
+    chapterNav.appendChild(b);
+    chapterButtons.push({ btn: b, idx });
+  });
+
+  function activeHeading(idx) {
+    for (let i = idx; i >= 0; i--) {
+      if (data.pages[i].heading) return data.pages[i].heading;
+    }
+    return data.title;
+  }
+
+  function clearStages() {
+    mountedStages.forEach((s) => s.destroy && s.destroy());
+    mountedStages = [];
+  }
+
+  function renderPage(idx) {
+    clearStages();
+    const pg = data.pages[idx];
+    const box = document.getElementById("gv-sanctuary");
+    box.innerHTML = "";
+
+    let activeCh = 0;
+    chapterButtons.forEach((cb, i) => {
+      if (cb.idx <= idx) activeCh = i;
+      cb.btn.classList.remove("is-active");
+    });
+    if (chapterButtons[activeCh]) chapterButtons[activeCh].btn.classList.add("is-active");
+
+    // Header
+    const head = document.createElement("div");
+    head.className = "gv-page-head";
+    const h2 = document.createElement("h2");
+    h2.className = "gv-page-title";
+    h2.textContent = pg.heading || activeHeading(idx);
+    const num = document.createElement("span");
+    num.className = "gv-page-num";
+    num.textContent = `${pg.page} / ${data.pages.length}`;
+    head.appendChild(h2);
+    head.appendChild(num);
+    box.appendChild(head);
+
+    // Quote (Page 1 quote is already hero-framed directly above; show verbatim quotes for Pages 2..10 here)
+    if (pg.quote && idx > 0) {
+      const bq = document.createElement("blockquote");
+      bq.className = "gv-hero-quote";
+      bq.style.maxWidth = "65ch";
+      bq.style.margin = "0 auto 28px";
+      const qp = document.createElement("p");
+      qp.textContent = pg.quote.text;
+      const qf = document.createElement("footer");
+      qf.textContent = `— ${pg.quote.author}`;
+      bq.appendChild(qp);
+      bq.appendChild(qf);
+      box.appendChild(bq);
+    }
+
+    // Real artwork for this exact page (skip duplicating hero portrait on page 1)
+    if (pg.art && idx > 0) {
+      if (pg.art.isSigil) {
+        const sw = document.createElement("div");
+        sw.className = "gv-sigil-stage";
+        const simg = document.createElement("img");
+        simg.src = pg.art.src;
+        simg.alt = "Divine Symbols & Sigils";
+        simg.className = "gv-sigil-img";
+        simg.onclick = () => {
+          simg.classList.toggle("is-lit");
+          atmo.emitSecretSparks(simg.getBoundingClientRect());
+        };
+        sw.appendChild(simg);
+        box.appendChild(sw);
+      } else {
+        const pw = document.createElement("div");
+        pw.className = "gv-plate-wrap";
+        const fr = document.createElement("div");
+        fr.className = "us-art-frame";
+        const st = document.createElement("div");
+        fr.appendChild(st);
+        pw.appendChild(fr);
+        box.appendChild(pw);
+        mountedStages.push(window.UnknownShoresDepthStage.mount(st, {
+          src: pg.art.src,
+          depth: pg.art.depth,
+          mood: "candle",
+          strength: 0.024,
+          alt: pg.heading || activeHeading(idx),
+          onInspect: openLightbox,
+        }));
+      }
+    }
+
+    // Exact verbatim prose
+    const prose = document.createElement("div");
+    prose.className = "gv-prose";
+    let dropApplied = false;
+    pg.paragraphs.forEach((txt) => {
+      const p = document.createElement("p");
+      p.textContent = txt;
+      if (!dropApplied && txt.length > 140) {
+        p.classList.add("has-dropcap");
+        dropApplied = true;
+      }
+      prose.appendChild(p);
+    });
+    box.appendChild(prose);
+
+    // Pagination (Back / 1..10 / Continue)
+    const pager = document.createElement("div");
+    pager.className = "gv-pager";
+
+    const prev = document.createElement("button");
+    prev.type = "button";
+    prev.className = "us-ctrl-btn";
+    prev.textContent = "Back";
+    prev.disabled = idx === 0;
+    prev.style.opacity = idx === 0 ? "0.4" : "1";
+    prev.onclick = () => goTo(idx - 1, true);
+
+    const dots = document.createElement("div");
+    dots.className = "gv-page-dots";
+    data.pages.forEach((pItem, pIdx) => {
+      const d = document.createElement("button");
+      d.type = "button";
+      d.className = "gv-dot" + (pIdx === idx ? " is-active" : "");
+      d.textContent = String(pItem.page);
+      d.onclick = () => goTo(pIdx, true);
+      dots.appendChild(d);
+    });
+
+    const next = document.createElement("button");
+    next.type = "button";
+    next.className = "us-ctrl-btn";
+    next.textContent = "Continue";
+    next.disabled = idx === data.pages.length - 1;
+    next.style.opacity = idx === data.pages.length - 1 ? "0.4" : "1";
+    next.onclick = () => goTo(idx + 1, true);
+
+    pager.appendChild(prev);
+    pager.appendChild(dots);
+    pager.appendChild(next);
+    box.appendChild(pager);
+  }
+
+  function goTo(idx, scrollToBox) {
+    if (idx < 0 || idx >= data.pages.length) return;
+    currentIdx = idx;
+    renderPage(idx);
+    if (scrollToBox) {
+      document.getElementById("gv-sanctuary").scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
+
+  renderPage(0);
+})();
+</script>
+</body>
+</html>

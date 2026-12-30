@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Vesari Triptych | Unknown Shores</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cardo:wght@400;700&family=Cinzel:wght@600;700&family=Cinzel+Decorative:wght@400;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=IM+Fell+English+SC&family=Lora:wght@400;600&family=Marcellus&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared/us-common.css">
+<link rel="stylesheet" href="shared/us-chrome.css">
+<style>
+body { background: #050d15; color: #f1eee5; }
+.hub-wrap {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: clamp(24px, 4vw, 52px) clamp(16px, 3vw, 40px) 60px;
+}
+.hub-head {
+  text-align: center;
+  margin-bottom: clamp(28px, 4vw, 48px);
+}
+.hub-title {
+  margin: 0 0 8px;
+  font-family: var(--us-display);
+  font-size: clamp(2rem, 4vw, 3.3rem);
+  color: #f3ca96;
+  text-shadow: 0 4px 26px rgba(0,0,0,0.9);
+}
+.hub-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(20px, 3vw, 34px);
+}
+.hub-piece {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  border: 1px solid rgba(217, 167, 111, 0.34);
+  background: rgba(7, 16, 24, 0.82);
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s var(--us-ease), border-color 0.25s ease, box-shadow 0.3s ease;
+}
+.hub-piece:hover {
+  transform: translateY(-4px);
+  border-color: #f3ca96;
+  box-shadow: 0 28px 66px rgba(0, 0, 0, 0.82), 0 0 34px rgba(217, 167, 111, 0.16);
+}
+.hub-art {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(217, 167, 111, 0.26);
+  background: #04090e;
+}
+.hub-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;
+}
+.hub-meta {
+  flex: 1;
+  padding: 20px 22px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.hub-meta h2 {
+  margin: 0;
+  font-family: var(--us-display);
+  font-size: 1.45rem;
+  color: #f3ca96;
+}
+.hub-sub {
+  margin: 0;
+  font-family: var(--us-heading);
+  font-size: 1rem;
+  color: #d9cbb3;
+}
+.hub-quote {
+  margin: 8px 0 0;
+  font-style: italic;
+  font-size: 1.02rem;
+  line-height: 1.45;
+  color: rgba(241, 238, 229, 0.84);
+}
+.hub-open {
+  margin-top: auto;
+  padding-top: 12px;
+  align-self: flex-start;
+  padding: 7px 14px;
+  border: 1px solid rgba(217, 167, 111, 0.44);
+  font-family: var(--us-ui);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #f3ca96;
+}
+@media (max-width: 960px) {
+  .hub-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<canvas id="bg-webgl" class="us-bg-webgl" aria-hidden="true"></canvas>
+<canvas id="bg-fx" class="us-bg-fx" aria-hidden="true"></canvas>
+<div class="us-shell">
+  <header class="us-topbar">
+    <a class="us-brand" href="index.html">
+      <img class="us-brand-logo" src="assets/canon/us_logo.webp" alt="Unknown Shores">
+    </a>
+    <div class="us-topbar-controls">
+      <a class="us-ctrl-btn" href="silent-dark.html">The Silent Dark</a>
+      <a class="us-ctrl-btn" href="the-vesari.html">Vesari</a>
+      <a class="us-ctrl-btn" href="goddess-vesari.html">The Goddess Vesari</a>
+    </div>
+  </header>
+
+  <main class="hub-wrap">
+    <div class="hub-head">
+      <h1 class="hub-title">Unknown Shores</h1>
+    </div>
+    <div class="hub-grid">
+      <a class="hub-piece" href="silent-dark.html">
+        <div class="hub-art"><img src="assets/canon/silent_dark_cover.jpeg" alt="The Silent Dark"></div>
+        <div class="hub-meta">
+          <h2>The Silent Dark</h2>
+          <p class="hub-sub">Stillness Between Worlds</p>
+          <p class="hub-quote">“Draw the curtains, bolt the door and dismiss the servants. Now, my dear lord, what do you propose we do about the cat?”</p>
+          <span class="hub-open">Open</span>
+        </div>
+      </a>
+
+      <a class="hub-piece" href="the-vesari.html">
+        <div class="hub-art"><img src="assets/canon/vesari_cover.jpeg" alt="Vesari"></div>
+        <div class="hub-meta">
+          <h2>Vesari</h2>
+          <p class="hub-sub">Children Of The Goddess</p>
+          <p class="hub-quote">“Nothing that quiet is ever harmless.”</p>
+          <span class="hub-open">Open</span>
+        </div>
+      </a>
+
+      <a class="hub-piece" href="goddess-vesari.html">
+        <div class="hub-art"><img src="assets/canon/goddess_p1.png" alt="The Goddess Vesari" style="object-position:center 18%;"></div>
+        <div class="hub-meta">
+          <h2>The Goddess Vesari</h2>
+          <p class="hub-sub">Mother Of Cats</p>
+          <p class="hub-quote">“I would sooner entertain a devil at my table. At least the devil would have the courtesy to tell me what it wanted.”</p>
+          <span class="hub-open">Open</span>
+        </div>
+      </a>
+    </div>
+  </main>
+</div>
+<script src="shared/webgl-atmosphere.js"></script>
+<script src="shared/us-chrome.js"></script>
+<script>
+window.UnknownShoresAtmosphere.create({
+  mode: "storm-sky",
+  bgCanvas: document.getElementById("bg-webgl"),
+  fxCanvas: document.getElementById("bg-fx"),
+});
+</script>
+</body>
+</html>
