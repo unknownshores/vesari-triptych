@@ -106,35 +106,37 @@
       float aspect = uRes.x / max(1.0, uRes.y);
       vec2 p = vec2((st.x - 0.5) * aspect, st.y - 0.5);
 
-      // Time slows gently as the reader crosses deeper into the Silent Dark
-      float speed = mix(0.052, 0.018, uDepth);
+      // Smooth, clearly perceptible rolling planar mist (gently deepens without ever freezing)
+      float speed = mix(0.18, 0.11, uDepth);
       float tm = uTime * speed;
 
-      vec2 flow = vec2(fbm(p * 1.4 + vec2(tm * 0.4, tm * 0.15)),
-                       fbm(p * 1.4 + vec2(5.2 - tm * 0.25, 3.1)));
-      float n1 = fbm(p * 2.6 + flow * 1.45 + vec2(-tm * 0.55, tm * 0.08));
-      float n2 = fbm(p * 4.8 + flow * 1.85 + vec2(-tm * 0.72, -tm * 0.12));
+      vec2 flow = vec2(fbm(p * 1.4 + vec2(tm * 0.55, tm * 0.22)),
+                       fbm(p * 1.4 + vec2(5.2 - tm * 0.38, 3.1 + tm * 0.16)));
+      float n1 = fbm(p * 2.6 + flow * 1.55 + vec2(-tm * 0.78, tm * 0.14));
+      float n2 = fbm(p * 4.8 + flow * 1.95 + vec2(-tm * 1.05, -tm * 0.18));
 
       // Waking storm palette (pelagic slate + teal lightning)
-      vec3 stormBase = mix(vec3(0.022, 0.048, 0.080), vec3(0.11, 0.18, 0.24), smoothstep(0.25, 0.80, n1));
-      stormBase = mix(stormBase, vec3(0.24, 0.33, 0.41), smoothstep(0.22, 0.84, n2) * 0.55);
-      float plume = exp(-pow((st.x - uOriginX) * 2.5, 2.0) - pow((st.y - 0.58) * 2.6, 2.0));
-      stormBase += vec3(0.42, 0.64, 0.76) * uFlash * (1.0 - uDepth) * plume * (0.2 + 0.8 * n1);
+      vec3 stormBase = mix(vec3(0.024, 0.052, 0.088), vec3(0.13, 0.21, 0.29), smoothstep(0.24, 0.80, n1));
+      stormBase = mix(stormBase, vec3(0.28, 0.38, 0.48), smoothstep(0.20, 0.84, n2) * 0.60);
+      float plume = exp(-pow((st.x - uOriginX) * 2.4, 2.0) - pow((st.y - 0.55) * 2.5, 2.0));
+      stormBase += vec3(0.48, 0.72, 0.88) * uFlash * plume * (0.25 + 0.85 * n1);
 
       // Silent Dark sanctuary palette (velvet obsidian + dream violet + warm lantern amber)
-      vec3 darkBase = mix(vec3(0.026, 0.018, 0.042), vec3(0.12, 0.068, 0.175), smoothstep(0.26, 0.82, n1));
-      float emberPocket = smoothstep(0.44, 0.86, n2) * exp(-length(p * vec2(0.85, 1.05)) * 1.35);
-      darkBase += vec3(0.38, 0.21, 0.08) * emberPocket * 0.62;
-      darkBase += vec3(0.24, 0.13, 0.34) * smoothstep(0.35, 0.85, n1) * 0.35;
+      vec3 darkBase = mix(vec3(0.030, 0.020, 0.052), vec3(0.15, 0.082, 0.225), smoothstep(0.24, 0.82, n1));
+      float emberPocket = smoothstep(0.40, 0.84, n2) * exp(-length(p * vec2(0.82, 1.02)) * 1.25);
+      darkBase += vec3(0.44, 0.25, 0.10) * emberPocket * 0.72;
+      darkBase += vec3(0.28, 0.15, 0.40) * smoothstep(0.32, 0.84, n1) * 0.42;
+      // Warm distant violet-amber planar pulse inside the Silent Dark
+      darkBase += vec3(0.56, 0.34, 0.68) * uFlash * plume * (0.18 + 0.65 * n2) * 0.65;
 
       // Organic luminance-field dissolve across the veil
-      float veilNoise = fbm(p * 2.1 + vec2(3.4, 1.9));
-      float blend = smoothstep(veilNoise - 0.24, veilNoise + 0.24, uDepth * 1.28 - 0.14);
+      float veilNoise = fbm(p * 2.1 + vec2(3.4 + tm * 0.18, 1.9));
+      float blend = smoothstep(veilNoise - 0.24, veilNoise + 0.24, uDepth * 1.22 - 0.06);
       vec3 col = mix(stormBase, darkBase, blend);
 
       // Subtle threshold gold seam right along the dissolve frontier
-      float seam = exp(-pow((uDepth * 1.28 - 0.14 - veilNoise) * 7.5, 2.0)) * sin(uDepth * 3.14159);
-      col += vec3(0.85, 0.62, 0.30) * seam * 0.22;
+      float seam = exp(-pow((uDepth * 1.22 - 0.06 - veilNoise) * 7.0, 2.0)) * (0.35 + 0.65 * sin(uDepth * 3.14159));
+      col += vec3(0.88, 0.65, 0.32) * seam * 0.24;
 
       // Warm bottom hearth vignette
       col *= 0.78 + 0.28 * (1.0 - length(st - vec2(0.5, 0.45)) * 0.7);
@@ -266,13 +268,13 @@
     const fxCanvas = opts.fxCanvas; // 2D overlay for mist, drifting dust motes, and blinking eyes
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
 
-    let paused = reduced.matches;
+    let paused = false;
     let elapsed = 4.6;
     let last = 0;
     let depth = typeof opts.initialDepth === "number" ? opts.initialDepth : 0.25;
     let targetDepth = depth;
     let flashStart = -99;
-    let nextFlash = 3.2;
+    let nextFlash = 2.6;
     let flashX = 0.58;
     let scrollNorm = 0;
 
@@ -332,6 +334,16 @@
     });
     bgCanvas.addEventListener("webglcontextrestored", () => {
       setupGL();
+      resize();
+    });
+    document.addEventListener("visibilitychange", () => {
+      if (!document.hidden) {
+        last = 0;
+        if (!gl || (gl.isContextLost && gl.isContextLost())) {
+          setupGL();
+          resize();
+        }
+      }
     });
     setupGL();
 
@@ -378,9 +390,9 @@
 
     // Subtle watching amber feline eyes in the far margins of The Silent Dark ("Stare if you dare")
     const eyes = [
-      { x: 0.07, y: 0.34, s: 1.0, nextBlink: 4.5, blinkAt: -9, phase: 0.4 },
-      { x: 0.92, y: 0.46, s: 0.9, nextBlink: 8.2, blinkAt: -9, phase: 2.1 },
-      { x: 0.08, y: 0.72, s: 0.85, nextBlink: 11.4, blinkAt: -9, phase: 4.0 },
+      { x: 0.036, y: 0.44, s: 1.0, nextBlink: 4.5, blinkAt: -9, phase: 0.4 },
+      { x: 0.962, y: 0.48, s: 0.95, nextBlink: 7.4, blinkAt: -9, phase: 2.1 },
+      { x: 0.042, y: 0.76, s: 0.9, nextBlink: 10.6, blinkAt: -9, phase: 4.0 },
     ];
 
     // Ephemeral secret particles (for Silent Dark offering)
@@ -489,17 +501,36 @@
         }
       } else if (mode === "planar-threshold") {
         const bg = c.createRadialGradient(w * 0.5, h * 0.38, w * 0.05, w * 0.5, h * 0.5, Math.max(w, h) * 0.85);
-        bg.addColorStop(0, "#1c1330");
-        bg.addColorStop(0.48, "#0f1526");
+        bg.addColorStop(0, "#1d1433");
+        bg.addColorStop(0.48, "#0f172a");
         bg.addColorStop(1, "#06060d");
         c.fillStyle = bg;
         c.fillRect(0, 0, w, h);
-        const ember = c.createRadialGradient(w * 0.5 + Math.sin(t * 0.25) * 90, h * 0.35, 10, w * 0.5, h * 0.4, w * 0.45);
-        ember.addColorStop(0, "rgba(185, 128, 72, 0.14)");
-        ember.addColorStop(0.5, "rgba(122, 78, 178, 0.10)");
-        ember.addColorStop(1, "rgba(0, 0, 0, 0)");
-        c.fillStyle = ember;
-        c.fillRect(0, 0, w, h);
+
+        // Animated volumetric amethyst-amber mist plumes in 2D fallback
+        for (let i = 0; i < 4; i++) {
+          const cx = w * (0.2 + i * 0.22) + Math.sin(t * (0.28 + i * 0.07) + i * 1.9) * (w * 0.14);
+          const cy = h * (0.3 + (i % 2) * 0.36) + Math.cos(t * (0.22 + i * 0.05) + i) * (h * 0.09);
+          const r = Math.max(w, h) * (0.28 + (i % 3) * 0.06);
+          const g = c.createRadialGradient(cx, cy, 8, cx, cy, r);
+          if (i % 2 === 0) {
+            g.addColorStop(0, "rgba(188, 128, 72, 0.18)");
+            g.addColorStop(0.5, "rgba(122, 74, 178, 0.11)");
+          } else {
+            g.addColorStop(0, "rgba(96, 134, 178, 0.16)");
+            g.addColorStop(0.5, "rgba(74, 52, 126, 0.10)");
+          }
+          g.addColorStop(1, "rgba(0, 0, 0, 0)");
+          c.fillStyle = g;
+          c.fillRect(0, 0, w, h);
+        }
+        if (flash > 0.02) {
+          const fl = c.createRadialGradient(w * flashX, h * 0.42, 10, w * flashX, h * 0.42, w * 0.46);
+          fl.addColorStop(0, `rgba(176, 152, 224, ${(flash * 0.34).toFixed(3)})`);
+          fl.addColorStop(1, "rgba(90, 60, 140, 0)");
+          c.fillStyle = fl;
+          c.fillRect(0, 0, w, h);
+        }
       } else {
         const bg = c.createRadialGradient(w * 0.5, h * 0.25, w * 0.04, w * 0.5, h * 0.45, Math.max(w, h) * 0.85);
         bg.addColorStop(0, "#1a2f44");
@@ -525,57 +556,57 @@
         drawFallbackBackdrop(ctx, w, h, t, flash);
       }
 
-      // Drifting mist along bottom third
-      const mistOpacity = mode === "storm-sky" ? 0.55 : mode === "planar-threshold" ? 0.42 : 0.34;
+      // Drifting mist along bottom half
+      const mistOpacity = mode === "storm-sky" ? 0.58 : mode === "planar-threshold" ? 0.62 : 0.36;
       for (const p of fogParticles) {
         const phase = ((t + p.offset) % p.life) / p.life;
-        const alpha = Math.sin(phase * Math.PI) * (0.28 + p.amp * 1.4) * mistOpacity;
-        const x = ((p.x + t * p.vel + 1.8) % 1.45 - 0.2) * w;
-        const y = h * (0.96 - phase * 0.25) + Math.sin(t * 0.22 + p.offset) * h * 0.022;
-        const size = Math.min(w, 1200) * p.size * (0.76 + phase * 0.7);
+        const alpha = Math.sin(phase * Math.PI) * (0.32 + p.amp * 1.5) * mistOpacity;
+        const x = ((p.x + t * p.vel * 1.4 + 1.8) % 1.45 - 0.2) * w;
+        const y = h * (0.96 - phase * 0.34) + Math.sin(t * 0.28 + p.offset) * h * 0.028;
+        const size = Math.min(w, 1200) * p.size * (0.80 + phase * 0.72);
         ctx.save();
         ctx.translate(x, y);
-        ctx.rotate(p.tilt + t * 0.022);
+        ctx.rotate(p.tilt + t * 0.028);
         ctx.globalAlpha = alpha;
         ctx.drawImage(mistSprite, -size * 0.8, -size * 0.38, size * 1.6, size * 0.76);
         ctx.restore();
       }
 
-      // Floating golden / wisteria motes (slow down inside Silent Dark to mirror timelessness!)
-      const moteFactor = mode === "planar-threshold" ? (1.0 - depth * 0.72) : 1.0;
-      const moteVis = mode === "storm-sky" ? 0.25 : mode === "planar-threshold" ? (0.35 + depth * 0.65) : 0.72;
+      // Floating golden / wisteria motes
+      const moteFactor = mode === "planar-threshold" ? (1.15 - depth * 0.35) : 1.0;
+      const moteVis = mode === "storm-sky" ? 0.28 : mode === "planar-threshold" ? (0.68 + depth * 0.32) : 0.75;
       for (const m of motes) {
         if (!paused) {
-          m.y -= m.vy * dt * moteFactor;
-          m.x += (m.vx + Math.sin(t * 0.6 + m.phase) * 0.004) * dt * moteFactor;
+          m.y -= m.vy * dt * moteFactor * 1.45;
+          m.x += (m.vx + Math.sin(t * 0.75 + m.phase) * 0.006) * dt * moteFactor;
           if (m.y < -0.02) { m.y = 1.02; m.x = Math.random(); }
           if (m.x < -0.02) m.x = 1.02;
           if (m.x > 1.02) m.x = -0.02;
         }
-        const tw = 0.45 + 0.55 * Math.sin(t * 1.4 + m.phase);
+        const tw = 0.45 + 0.55 * Math.sin(t * 1.6 + m.phase);
         ctx.beginPath();
-        ctx.arc(m.x * w, m.y * h, m.r, 0, Math.PI * 2);
+        ctx.arc(m.x * w, m.y * h, m.r * (mode === "planar-threshold" ? 1.15 : 1.0), 0, Math.PI * 2);
         ctx.fillStyle = m.warm
-          ? `rgba(243, 202, 150, ${(0.34 * tw * moteVis).toFixed(3)})`
-          : `rgba(182, 148, 232, ${(0.30 * tw * moteVis).toFixed(3)})`;
+          ? `rgba(243, 202, 150, ${(0.44 * tw * moteVis).toFixed(3)})`
+          : `rgba(188, 156, 240, ${(0.40 * tw * moteVis).toFixed(3)})`;
         ctx.fill();
       }
 
-      // Subtle blinking feline eyes in far margins when deep in The Silent Dark
-      if (mode === "planar-threshold" && w > 980 && depth > 0.25) {
-        const baseVis = Math.min(1, (depth - 0.25) / 0.55);
+      // Subtle blinking amber feline eyes in far margins of The Silent Dark
+      if (mode === "planar-threshold" && w > 980) {
+        const baseVis = 0.52 + Math.min(0.48, depth * 0.48);
         for (const e of eyes) {
           if (!paused && t >= e.nextBlink) {
             e.blinkAt = t;
-            e.nextBlink = t + 5.5 + Math.random() * 6.0;
+            e.nextBlink = t + 4.8 + Math.random() * 5.2;
           }
           const bd = t - e.blinkAt;
           let open = 1.0;
           if (bd >= 0 && bd < 0.28) {
             open = Math.abs(bd - 0.14) / 0.14;
           }
-          const presence = Math.max(0, Math.sin(t * 0.24 + e.phase)) * 0.55 * baseVis;
-          drawCatEyePair(ctx, e.x * w, e.y * h, e.s, open, presence);
+          const presence = Math.max(0.14, 0.5 + 0.5 * Math.sin(t * 0.36 + e.phase)) * 0.72 * baseVis;
+          drawCatEyePair(ctx, e.x * w, e.y * h, e.s * 1.08, open, presence);
         }
       }
 
@@ -600,40 +631,50 @@
     }
 
     function render(ts) {
-      if (!last) last = ts;
-      const dt = Math.min(0.08, Math.max(0, (ts - last) / 1000));
-      last = ts;
-
-      if (!paused) {
-        elapsed += dt;
-        depth += (targetDepth - depth) * Math.min(1, dt * 3.0);
-        if (mode !== "candle-sanctuary" && elapsed >= nextFlash) {
-          flashStart = elapsed;
-          flashX = 0.22 + Math.random() * 0.56;
-          nextFlash = elapsed + 7.5 + Math.random() * 6.5;
-        }
-      } else {
-        depth = targetDepth;
-      }
-
-      const flash = paused ? 0 : flashPulse(elapsed);
-      if (window.UnknownShoresDepthStage) {
-        window.UnknownShoresDepthStage.setFlash(flash);
-      }
-
-      if (gl && prog) {
-        gl.useProgram(prog);
-        if (u.uRes) gl.uniform2f(u.uRes, bgCanvas.width, bgCanvas.height);
-        if (u.uTime) gl.uniform1f(u.uTime, elapsed);
-        if (u.uFlash) gl.uniform1f(u.uFlash, flash);
-        if (u.uOriginX) gl.uniform1f(u.uOriginX, flashX);
-        if (u.uDepth) gl.uniform1f(u.uDepth, depth);
-        if (u.uScroll) gl.uniform1f(u.uScroll, scrollNorm);
-        gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
-      }
-
-      drawOverlay(elapsed, dt, flash);
       requestAnimationFrame(render);
+      try {
+        if (!last) last = ts;
+        const dt = Math.min(0.08, Math.max(0, (ts - last) / 1000));
+        last = ts;
+
+        if (!paused) {
+          elapsed += dt;
+          depth += (targetDepth - depth) * Math.min(1, dt * 3.0);
+          if (mode !== "candle-sanctuary" && elapsed >= nextFlash) {
+            flashStart = elapsed;
+            flashX = 0.22 + Math.random() * 0.56;
+            nextFlash = elapsed + 5.2 + Math.random() * 4.5;
+          }
+        } else {
+          depth = targetDepth;
+        }
+
+        const flash = paused ? 0 : flashPulse(elapsed);
+        if (window.UnknownShoresDepthStage) {
+          window.UnknownShoresDepthStage.setFlash(flash);
+        }
+
+        if (gl && gl.isContextLost && gl.isContextLost()) {
+          gl = null;
+          prog = null;
+          bgCanvas.style.opacity = "0";
+        }
+
+        if (gl && prog) {
+          gl.useProgram(prog);
+          if (u.uRes) gl.uniform2f(u.uRes, bgCanvas.width, bgCanvas.height);
+          if (u.uTime) gl.uniform1f(u.uTime, elapsed);
+          if (u.uFlash) gl.uniform1f(u.uFlash, flash);
+          if (u.uOriginX) gl.uniform1f(u.uOriginX, flashX);
+          if (u.uDepth) gl.uniform1f(u.uDepth, depth);
+          if (u.uScroll) gl.uniform1f(u.uScroll, scrollNorm);
+          gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+        }
+
+        drawOverlay(elapsed, dt, flash);
+      } catch (err) {
+        // Keep animation loop alive even if a transient WebGL frame throws
+      }
     }
 
     requestAnimationFrame(render);
