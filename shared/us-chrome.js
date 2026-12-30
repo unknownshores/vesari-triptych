@@ -422,9 +422,11 @@
       shell.appendChild(bottomWrap);
     }
 
-    // 3. Official Bottom Menu Bar
-    const newFooter = buildFooter();
-    shell.appendChild(newFooter);
+    // 3. Standalone footer only. Embedded Triptych pages use the native World Anvil host footer.
+    if (window.self === window.top) {
+      const newFooter = buildFooter();
+      shell.appendChild(newFooter);
+    }
 
     // 4. Exact Finished World Anvil Left-Hand Compass Menu (.us-compass-atlas)
     const compass = buildFinishedCompassMenu();
