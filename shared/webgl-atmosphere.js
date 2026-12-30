@@ -414,7 +414,7 @@
     resize();
 
     function flashPulse(t) {
-      if (mode === "candle-sanctuary") return 0;
+      if (mode === "candle-sanctuary" || mode === "planar-threshold") return 0;
       const d = t - flashStart;
       if (d < 0 || d > 0.85) return 0;
       return 0.69 * Math.exp(-Math.pow((d - 0.11) / 0.065, 2)) + 0.40 * Math.exp(-Math.pow((d - 0.42) / 0.15, 2));
