@@ -15,10 +15,10 @@
   const WA_FOLLOW_URL = "https://www.worldanvil.com/world/19149165-319c-42f3-83c9-17b6f5247cf9/subscribe";
   const WA_COMPASS_IMG = "assets/canon/wa_compass_6982203.webp";
 
-  const ARTICLE_CANON_URLS = {
-    "silent-dark.html": WA_WORLD + "/a/the-silent-dark-location",
-    "the-vesari.html": WA_WORLD + "/a/vesari-species",
-    "goddess-vesari.html": WA_WORLD + "/a/the-goddess-vesari-person",
+  const ARTICLE_IDS = {
+    "silent-dark.html": "8a1f84f4-6ca0-4934-bdc6-25052e3272c3",
+    "the-vesari.html": "49165bcb-7965-460c-8912-9a59ddc8f860",
+    "goddess-vesari.html": "7eddcfe7-046f-4a13-9ebe-780cef284034",
   };
 
   function resolveHref(href) {
@@ -349,23 +349,20 @@
 
   function buildLikeFollowBar() {
     const curFile = (location.pathname.split("/").pop() || "index.html").toLowerCase();
-    const canonUrl = ARTICLE_CANON_URLS[curFile];
-    if (!canonUrl) return null;
+    const articleId = ARTICLE_IDS[curFile];
+    if (!articleId) return null;
 
     const bar = document.createElement("div");
     bar.className = "us-article-actions";
     bar.setAttribute("aria-label", "Article actions");
 
-    // Like Article button (records local appreciation + links to World Anvil article)
+    // Like Article uses World Anvil’s actual native article favourite route.
     const likeLink = document.createElement("a");
     likeLink.className = "us-action-btn";
-    likeLink.href = canonUrl + "#likes-indicator";
+    likeLink.href = "https://www.worldanvil.com/world/article/" + articleId + "/favourite";
     likeLink.target = "_blank";
     likeLink.rel = "noopener noreferrer";
     likeLink.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg><span>Like Article</span>`;
-    likeLink.addEventListener("click", () => {
-      likeLink.classList.add("is-liked");
-    });
 
     // Follow World button (exact World Anvil world subscribe endpoint)
     const followLink = document.createElement("a");
