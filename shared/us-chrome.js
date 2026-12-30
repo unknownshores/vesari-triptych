@@ -159,7 +159,7 @@
     brand.target = "_blank";
     brand.rel = "noopener noreferrer";
     brand.setAttribute("aria-label", "Unknown Shores World Home");
-    brand.innerHTML = `<img src="assets/canon/us_logo.webp" alt="Unknown Shores">`;
+    brand.innerHTML = `<img src="assets/canon/us_emblem.webp" width="1232" height="315" alt="Unknown Shores">`;
     header.appendChild(brand);
 
     const nav = document.createElement("nav");
