@@ -276,42 +276,64 @@
     let flashX = 0.58;
     let scrollNorm = 0;
 
-    // WebGL setup (with graceful fallback if browser WebGL context pool evicts a background tab)
+    // WebGL setup (with automatic 2D atmospheric canvas fallback + context restore)
     let gl = null, prog = null, u = {};
+    function setupGL() {
+      try {
+        const ctxGl = bgCanvas.getContext("webgl", { alpha: false, antialias: false });
+        if (!ctxGl) {
+          bgCanvas.style.opacity = "0";
+          return false;
+        }
+        const fragSrc = mode === "planar-threshold" ? FRAG_SILENT : mode === "candle-sanctuary" ? FRAG_CANDLE : FRAG_STORM;
+        const vs = compile(ctxGl, ctxGl.VERTEX_SHADER, VERT);
+        const fs = compile(ctxGl, ctxGl.FRAGMENT_SHADER, fragSrc);
+        if (!vs || !fs) {
+          bgCanvas.style.opacity = "0";
+          return false;
+        }
+        const p = ctxGl.createProgram();
+        ctxGl.attachShader(p, vs);
+        ctxGl.attachShader(p, fs);
+        ctxGl.linkProgram(p);
+        if (!ctxGl.getProgramParameter(p, ctxGl.LINK_STATUS)) {
+          bgCanvas.style.opacity = "0";
+          return false;
+        }
+        ctxGl.useProgram(p);
+        const buf = ctxGl.createBuffer();
+        ctxGl.bindBuffer(ctxGl.ARRAY_BUFFER, buf);
+        ctxGl.bufferData(ctxGl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), ctxGl.STATIC_DRAW);
+        const loc = ctxGl.getAttribLocation(p, "xy");
+        ctxGl.enableVertexAttribArray(loc);
+        ctxGl.vertexAttribPointer(loc, 2, ctxGl.FLOAT, false, 0, 0);
+        const locs = {};
+        for (const k of ["uRes", "uTime", "uFlash", "uOriginX", "uDepth", "uScroll"]) {
+          locs[k] = ctxGl.getUniformLocation(p, k);
+        }
+        gl = ctxGl;
+        prog = p;
+        u = locs;
+        bgCanvas.style.opacity = "1";
+        gl.viewport(0, 0, bgCanvas.width, bgCanvas.height);
+        return true;
+      } catch (e) {
+        gl = null;
+        prog = null;
+        bgCanvas.style.opacity = "0";
+        return false;
+      }
+    }
     bgCanvas.addEventListener("webglcontextlost", (ev) => {
       ev.preventDefault();
       gl = null;
+      prog = null;
       bgCanvas.style.opacity = "0";
     });
-    try {
-      gl = bgCanvas.getContext("webgl", { alpha: false, antialias: false });
-      if (!gl) bgCanvas.style.opacity = "0";
-      if (gl) {
-        const fragSrc = mode === "planar-threshold" ? FRAG_SILENT : mode === "candle-sanctuary" ? FRAG_CANDLE : FRAG_STORM;
-        const vs = compile(gl, gl.VERTEX_SHADER, VERT);
-        const fs = compile(gl, gl.FRAGMENT_SHADER, fragSrc);
-        if (vs && fs) {
-          prog = gl.createProgram();
-          gl.attachShader(prog, vs);
-          gl.attachShader(prog, fs);
-          gl.linkProgram(prog);
-          if (gl.getProgramParameter(prog, gl.LINK_STATUS)) {
-            gl.useProgram(prog);
-            const buf = gl.createBuffer();
-            gl.bindBuffer(gl.ARRAY_BUFFER, buf);
-            gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
-            const loc = gl.getAttribLocation(prog, "xy");
-            gl.enableVertexAttribArray(loc);
-            gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
-            for (const k of ["uRes", "uTime", "uFlash", "uOriginX", "uDepth", "uScroll"]) {
-              u[k] = gl.getUniformLocation(prog, k);
-            }
-          }
-        }
-      }
-    } catch (e) {
-      gl = null;
-    }
+    bgCanvas.addEventListener("webglcontextrestored", () => {
+      setupGL();
+    });
+    setupGL();
 
     // 2D atmospheric overlay (soft mist sprites + suspended golden motes + optional Silent Dark feline eyes)
     const ctx = fxCanvas ? fxCanvas.getContext("2d") : null;
@@ -422,10 +444,86 @@
       c.restore();
     }
 
-    function drawOverlay(t, dt) {
+    function drawFallbackBackdrop(c, w, h, t, flash) {
+      if (mode === "candle-sanctuary") {
+        // Rich crimson-plum shrine + animated dual altar candles
+        const bg = c.createRadialGradient(w * 0.5, h * 0.45, w * 0.04, w * 0.5, h * 0.45, Math.max(w, h) * 0.8);
+        bg.addColorStop(0, "#2b0d1b");
+        bg.addColorStop(0.55, "#15070e");
+        bg.addColorStop(1, "#090307");
+        c.fillStyle = bg;
+        c.fillRect(0, 0, w, h);
+
+        const flicker1 = 0.88 + 0.12 * Math.sin(t * 7.2) * Math.cos(t * 4.3);
+        const flicker2 = 0.88 + 0.12 * Math.sin(t * 6.5 + 1.4) * Math.cos(t * 3.9);
+        const candles = w > 760
+          ? [{ x: w * 0.068, y: h * 0.72, fl: flicker1 }, { x: w * 0.932, y: h * 0.72, fl: flicker2 }]
+          : [{ x: w * 0.12, y: h * 0.80, fl: flicker1 }];
+        for (const cd of candles) {
+          const halo = c.createRadialGradient(cd.x, cd.y - 30, 4, cd.x, cd.y - 30, 210 * cd.fl);
+          halo.addColorStop(0, "rgba(255, 178, 86, 0.34)");
+          halo.addColorStop(0.42, "rgba(196, 86, 36, 0.14)");
+          halo.addColorStop(1, "rgba(120, 30, 20, 0)");
+          c.fillStyle = halo;
+          c.fillRect(cd.x - 240, cd.y - 260, 480, 480);
+
+          // Wax pillar
+          const wax = c.createLinearGradient(cd.x - 14, cd.y, cd.x + 14, cd.y);
+          wax.addColorStop(0, "#3a251d");
+          wax.addColorStop(0.45, "#7d5b44");
+          wax.addColorStop(1, "#2a1813");
+          c.fillStyle = wax;
+          c.fillRect(cd.x - 13, cd.y, 26, h - cd.y);
+
+          // Flame teardrop
+          const sway = Math.sin(t * 4.2 + cd.x) * 3.5;
+          const fl = c.createRadialGradient(cd.x + sway * 0.4, cd.y - 22, 2, cd.x + sway, cd.y - 28, 34 * cd.fl);
+          fl.addColorStop(0, "rgba(255, 250, 224, 0.98)");
+          fl.addColorStop(0.35, "rgba(255, 182, 74, 0.85)");
+          fl.addColorStop(0.75, "rgba(218, 88, 28, 0.32)");
+          fl.addColorStop(1, "rgba(180, 40, 10, 0)");
+          c.fillStyle = fl;
+          c.beginPath();
+          c.ellipse(cd.x + sway, cd.y - 26, 14 * cd.fl, 32 * cd.fl, sway * 0.02, 0, Math.PI * 2);
+          c.fill();
+        }
+      } else if (mode === "planar-threshold") {
+        const bg = c.createRadialGradient(w * 0.5, h * 0.38, w * 0.05, w * 0.5, h * 0.5, Math.max(w, h) * 0.85);
+        bg.addColorStop(0, "#1c1330");
+        bg.addColorStop(0.48, "#0f1526");
+        bg.addColorStop(1, "#06060d");
+        c.fillStyle = bg;
+        c.fillRect(0, 0, w, h);
+        const ember = c.createRadialGradient(w * 0.5 + Math.sin(t * 0.25) * 90, h * 0.35, 10, w * 0.5, h * 0.4, w * 0.45);
+        ember.addColorStop(0, "rgba(185, 128, 72, 0.14)");
+        ember.addColorStop(0.5, "rgba(122, 78, 178, 0.10)");
+        ember.addColorStop(1, "rgba(0, 0, 0, 0)");
+        c.fillStyle = ember;
+        c.fillRect(0, 0, w, h);
+      } else {
+        const bg = c.createRadialGradient(w * 0.5, h * 0.25, w * 0.04, w * 0.5, h * 0.45, Math.max(w, h) * 0.85);
+        bg.addColorStop(0, "#1a2f44");
+        bg.addColorStop(0.52, "#0c1b2a");
+        bg.addColorStop(1, "#050d16");
+        c.fillStyle = bg;
+        c.fillRect(0, 0, w, h);
+        if (flash > 0.02) {
+          const fl = c.createRadialGradient(w * flashX, h * 0.35, 10, w * flashX, h * 0.35, w * 0.5);
+          fl.addColorStop(0, `rgba(170, 206, 245, ${(flash * 0.38).toFixed(3)})`);
+          fl.addColorStop(1, "rgba(100, 140, 190, 0)");
+          c.fillStyle = fl;
+          c.fillRect(0, 0, w, h);
+        }
+      }
+    }
+
+    function drawOverlay(t, dt, flash) {
       if (!ctx) return;
       const w = fxCanvas.width, h = fxCanvas.height;
       ctx.clearRect(0, 0, w, h);
+      if (!gl || !prog) {
+        drawFallbackBackdrop(ctx, w, h, t, flash);
+      }
 
       // Drifting mist along bottom third
       const mistOpacity = mode === "storm-sky" ? 0.55 : mode === "planar-threshold" ? 0.42 : 0.34;
@@ -534,7 +632,7 @@
         gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
       }
 
-      drawOverlay(elapsed, dt);
+      drawOverlay(elapsed, dt, flash);
       requestAnimationFrame(render);
     }
 

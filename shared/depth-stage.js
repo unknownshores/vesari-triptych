@@ -171,17 +171,41 @@
       destroyed: false,
     };
 
+    // Reserve WebGL context budget exclusively for the full-screen atmospheric #bg-webgl shader.
+    // Artwork stages use silky GPU-accelerated CSS 3D tilt + dynamic atmospheric sheen (0 WebGL contexts!).
+    const sheen = document.createElement("div");
+    sheen.style.cssText =
+      "position:absolute;inset:0;pointer-events:none;z-index:3;opacity:0;transition:opacity 240ms ease;mix-blend-mode:screen;";
+    container.appendChild(sheen);
+    img.style.transition = "transform 220ms cubic-bezier(0.22, 1, 0.36, 1)";
+    img.style.willChange = "transform";
+
     const onMove = (e) => {
       const r = container.getBoundingClientRect();
       if (!r.width || !r.height) return;
-      state.tx = ((e.clientX - r.left) / r.width - 0.5) * 2.0;
-      state.ty = -((e.clientY - r.top) / r.height - 0.5) * 2.0;
+      const nx = (e.clientX - r.left) / r.width;
+      const ny = (e.clientY - r.top) / r.height;
+      state.tx = (nx - 0.5) * 2.0;
+      state.ty = -(ny - 0.5) * 2.0;
       state.hovering = true;
+      if (!reduced.matches && !globalPaused) {
+        const dx = (-state.tx * 7).toFixed(2);
+        const dy = (state.ty * 5).toFixed(2);
+        img.style.transform = `scale(1.035) translate3d(${dx}px, ${dy}px, 0)`;
+        const tint =
+          moodName === "candle" ? "rgba(255, 198, 128, 0.22)" :
+          moodName === "lantern" ? "rgba(176, 138, 240, 0.20)" :
+          "rgba(165, 205, 242, 0.18)";
+        sheen.style.background = `radial-gradient(circle at ${(nx * 100).toFixed(1)}% ${(ny * 100).toFixed(1)}%, ${tint}, transparent 58%)`;
+        sheen.style.opacity = "1";
+      }
     };
     const onLeave = () => {
       state.tx = 0;
       state.ty = 0;
       state.hovering = false;
+      img.style.transform = "scale(1) translate3d(0, 0, 0)";
+      sheen.style.opacity = "0";
     };
     container.addEventListener("pointermove", onMove, { passive: true });
     container.addEventListener("pointerleave", onLeave, { passive: true });
@@ -191,69 +215,7 @@
       container.addEventListener("click", () => opts.onInspect(src, opts.alt || ""));
     }
 
-    function initGL() {
-      if (state.destroyed) return;
-      const gl = canvas.getContext("webgl", { alpha: false, antialias: true, powerPreference: "high-performance" });
-      if (!gl) return;
-      const vs = compile(gl, gl.VERTEX_SHADER, VERT);
-      const fs = compile(gl, gl.FRAGMENT_SHADER, FRAG);
-      if (!vs || !fs) return;
-      const prog = gl.createProgram();
-      gl.attachShader(prog, vs);
-      gl.attachShader(prog, fs);
-      gl.linkProgram(prog);
-      if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) return;
-      gl.useProgram(prog);
-
-      const buf = gl.createBuffer();
-      gl.bindBuffer(gl.ARRAY_BUFFER, buf);
-      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
-      const loc = gl.getAttribLocation(prog, "aPos");
-      gl.enableVertexAttribArray(loc);
-      gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
-
-      state.gl = gl;
-      state.prog = prog;
-      state.u = {
-        uImg: gl.getUniformLocation(prog, "uImg"),
-        uDepth: gl.getUniformLocation(prog, "uDepth"),
-        uOffset: gl.getUniformLocation(prog, "uOffset"),
-        uTime: gl.getUniformLocation(prog, "uTime"),
-        uMood: gl.getUniformLocation(prog, "uMood"),
-        uFlash: gl.getUniformLocation(prog, "uFlash"),
-        uStrength: gl.getUniformLocation(prog, "uStrength"),
-      };
-
-      const onBothLoaded = (depthSource) => {
-        if (state.destroyed) return;
-        try {
-          state.imgTex = makeTexture(gl, img);
-          state.depthTex = makeTexture(gl, depthSource);
-          state.ready = true;
-          canvas.classList.add("is-ready");
-          resizeOne(state);
-          drawOne(state, performance.now() / 1000);
-        } catch (err) {
-          console.warn("DepthStage texture bind fallback:", err);
-        }
-      };
-
-      if (depthSrc) {
-        const dImg = new Image();
-        dImg.decoding = "async";
-        dImg.onload = () => onBothLoaded(dImg);
-        dImg.onerror = () => onBothLoaded(makeFallbackDepth(img));
-        dImg.src = depthSrc;
-      } else {
-        onBothLoaded(makeFallbackDepth(img));
-      }
-    }
-
-    if (img.complete && img.naturalWidth > 0) {
-      initGL();
-    } else {
-      img.addEventListener("load", initGL, { once: true });
-    }
+    canvas.remove();
 
     state.destroy = () => {
       state.destroyed = true;
