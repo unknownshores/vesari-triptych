@@ -276,10 +276,16 @@
     let flashX = 0.58;
     let scrollNorm = 0;
 
-    // WebGL setup
+    // WebGL setup (with graceful fallback if browser WebGL context pool evicts a background tab)
     let gl = null, prog = null, u = {};
+    bgCanvas.addEventListener("webglcontextlost", (ev) => {
+      ev.preventDefault();
+      gl = null;
+      bgCanvas.style.opacity = "0";
+    });
     try {
       gl = bgCanvas.getContext("webgl", { alpha: false, antialias: false });
+      if (!gl) bgCanvas.style.opacity = "0";
       if (gl) {
         const fragSrc = mode === "planar-threshold" ? FRAG_SILENT : mode === "candle-sanctuary" ? FRAG_CANDLE : FRAG_STORM;
         const vs = compile(gl, gl.VERTEX_SHADER, VERT);
